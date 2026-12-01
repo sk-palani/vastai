@@ -1285,7 +1285,7 @@
   },
   "1183": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"RealSkin.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -2320,7 +2320,7 @@
       ],
       "font": "DSEG14Classic-Bold.ttf",
       "size": 32,
-      "color": "#0ABDC6FF",
+      "color": "#FF7070FF",
       "background_color": "#00000000",
       "shadow_distance": 0,
       "shadow_blur": 0,
@@ -3010,8 +3010,8 @@
   },
   "1200:1178": {
     "inputs": {
-      "lens_distortion": -0.001,
-      "color_temperature": -0.01,
+      "lens_distortion": -0.01,
+      "color_temperature": -0.1,
       "tint": -0.05,
       "atmosphere_enabled": true,
       "haze_strength": 0,
@@ -3026,8 +3026,8 @@
       "promist_strength": 0.01,
       "halation_strength": 0.1,
       "chromatic_aberration": 0,
-      "vignette_intensity": 0.21000000000000008,
-      "grain_power": 0.021000000000000005,
+      "vignette_intensity": 0.21,
+      "grain_power": 0.021,
       "monochrome_grain": true,
       "highlight_rolloff": 0.05,
       "image": [
@@ -3192,12 +3192,12 @@
   },
   "1050:918": {
     "inputs": {
-      "lens_distortion": 0,
+      "lens_distortion": -0.01,
       "color_temperature": -0.2,
       "tint": -0.05,
       "atmosphere_enabled": true,
-      "haze_strength": 0,
-      "lift_blacks": 0.09999999999999999,
+      "haze_strength": 0.12,
+      "lift_blacks": 0,
       "depth_offset": 0,
       "f_stop": "Manual",
       "dof_intensity": 0,
@@ -3208,9 +3208,9 @@
       "promist_strength": 0.01,
       "halation_strength": 0.1,
       "chromatic_aberration": 0,
-      "vignette_intensity": 0.21,
-      "grain_power": 0.021,
-      "monochrome_grain": false,
+      "vignette_intensity": 0.14,
+      "grain_power": 0.014,
+      "monochrome_grain": true,
       "highlight_rolloff": 0.05,
       "image": [
         "1000",
