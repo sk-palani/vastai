@@ -160,8 +160,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1376",
-        0
+        "1249",
+        1
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -371,8 +371,8 @@
         0
       ],
       "clip": [
-        "1376",
-        0
+        "1249",
+        1
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1323,8 +1323,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1376",
-        0
+        "1249",
+        1
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1673,8 +1673,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1376",
-        0
+        "1249",
+        1
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -2397,7 +2397,7 @@
       "right_reserve": 0,
       "round_to_multiple": "8",
       "background_image": [
-        "1232",
+        "1476",
         0
       ],
       "layer_image": [
@@ -2449,24 +2449,9 @@
       "ver": "3.13.0"
     }
   },
-  "1376": {
-    "inputs": {
-      "stop_at_clip_layer": -2,
-      "clip": [
-        "1249",
-        1
-      ]
-    },
-    "class_type": "CLIPSetLastLayer",
-    "_meta": {
-      "title": "CLIP Set Last Layer",
-      "cnr_id": "comfy-core",
-      "ver": "0.45.0"
-    }
-  },
   "1377": {
     "inputs": {
-      "text": " \nChange  hair to natural deep black while retaining the existing highlights, hairstyle, individual strands and hair texture.\nAdd some freckles in the face.\n\nRecreate the subject to match v1dhyas body proportions\n\nPreserve the subject's exact original facial expression . The input image's expression and eye state take precedence over the character's learned appearance.\n\n\n\nRemove people other than the main subject. Reconstruct only the areas they occupied, continuing the surrounding environment naturally.\n\n{{TRIGGER_WORDS}}\n\n\nRemove unwanted letterboxing, black or white borders, empty margins and screenshot interface elements, including Android status bars, navigation bars, icons and system overlays. Naturally extend the existing background into these areas, matching surrounding colours, textures, lighting and visual details.\n\n\nRemove visible text overlays, lettering and typography from the foreground. Reconstruct only the affected areas while preserving nearby scenery and objects.\n\n \nOnly perform the explicitly requested modifications. Everything else, including the original background and surrounding scene, must remain visually faithful to the input image."
+      "text": " \nChange  hair to natural deep black while retaining the existing highlights, hairstyle, individual strands and hair texture.\nAdd some freckles in the face.\n\nRecreate the subject to match v1dhyas body proportions\n\nMatch the subject's skin complexion to the characteristic complexion learned by the v1dhya5 identity LoRA. The target is a natural South Indian medium-dark brown complexion, with rich, consistent brown skin colour and a subtle neutral-to-olive undertone. Do not simply preserve or reproduce the input image's original skin colour if it differs from the identity reference.\n\nApply this complexion consistently across the face, forehead, ears, neck, shoulders, arms, hands and all other exposed skin. Maintain natural differences in brightness caused by lighting, but do not create differences in the underlying skin colour between the face and body.\n\nPreserve realistic melanin-rich skin appearance, natural pigmentation, fine skin texture and subtle tonal variation. Avoid reddish, pink, magenta, copper, orange or excessively golden colour casts. Do not make the complexion pale, light brown, artificially tanned, overly saturated or unnaturally dark.\n\nPreserve the original lighting, exposure, highlights, shadows and three-dimensional facial modelling. Adjust the skin's underlying colour and complexion without changing the scene's lighting or applying a global colour filter.\n\n\nPreserve the subject's exact original facial expression . The input image's expression and eye state take precedence over the character's learned appearance.\n\n\n\nRemove people other than the main subject. Reconstruct only the areas they occupied, continuing the surrounding environment naturally.\n\n{{TRIGGER_WORDS}}\n\n\nRemove unwanted letterboxing, black or white borders, empty margins and screenshot interface elements, including Android status bars, navigation bars, icons and system overlays. Naturally extend the existing background into these areas, matching surrounding colours, textures, lighting and visual details.\n\n\nRemove visible text overlays, lettering and typography from the foreground. Reconstruct only the affected areas while preserving nearby scenery and objects.\n\n \nOnly perform the explicitly requested modifications. Everything else, including the original background and surrounding scene, must remain visually faithful to the input image."
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -2807,58 +2792,58 @@
       "ver": "a7d0c7bb36652252554907589eb60826143c5848"
     }
   },
-  "1188:1175": {
+  "1472": {
     "inputs": {
-      "conditioning": [
-        "1187",
-        0
-      ],
-      "latent": [
-        "1188:1176",
-        0
-      ]
+      "text": "Klein9B Step"
     },
-    "class_type": "ReferenceLatent",
+    "class_type": "AUSBOSS_NODES_CalloutTile",
     "_meta": {
-      "title": "Set Reference Latent",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
+      "title": "Callout Tile 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.29.0"
     }
   },
-  "1188:1176": {
+  "1473": {
     "inputs": {
-      "pixels": [
-        "1191",
-        0
-      ],
-      "vae": [
-        "926",
-        0
-      ]
+      "text": "CaptioningSteps"
     },
-    "class_type": "VAEEncode",
+    "class_type": "AUSBOSS_NODES_CalloutTile",
     "_meta": {
-      "title": "VAE Encode",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
+      "title": "Callout Tile 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.29.0"
     }
   },
-  "1188:1177": {
+  "1474": {
     "inputs": {
-      "conditioning": [
-        "1186",
-        0
-      ],
-      "latent": [
-        "1188:1176",
+      "text": [
+        "1150",
         0
       ]
     },
-    "class_type": "ReferenceLatent",
+    "class_type": "AUSBOSS_NODES_ShowText",
     "_meta": {
-      "title": "Set Reference Latent",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
+      "title": "Show Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.17.0"
+    }
+  },
+  "1476": {
+    "inputs": {
+      "any_01": [
+        "1232",
+        0
+      ],
+      "any_02": [
+        "1135",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.2610300006"
     }
   },
   "1020:857": {
@@ -2905,6 +2890,60 @@
       ],
       "latent": [
         "1020:858",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1188:1175": {
+    "inputs": {
+      "conditioning": [
+        "1187",
+        0
+      ],
+      "latent": [
+        "1188:1176",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1188:1176": {
+    "inputs": {
+      "pixels": [
+        "1191",
+        0
+      ],
+      "vae": [
+        "926",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1188:1177": {
+    "inputs": {
+      "conditioning": [
+        "1186",
+        0
+      ],
+      "latent": [
+        "1188:1176",
         0
       ]
     },
@@ -3060,97 +3099,6 @@
       "ver": "0.44.2"
     }
   },
-  "1050:918": {
-    "inputs": {
-      "lens_distortion": 0,
-      "color_temperature": -0.2,
-      "tint": -0.05,
-      "atmosphere_enabled": true,
-      "haze_strength": 0,
-      "lift_blacks": 0.09999999999999999,
-      "depth_offset": 0,
-      "f_stop": "Manual",
-      "dof_intensity": 0,
-      "dof_auto_focus": false,
-      "dof_sharpness_radius": 0,
-      "dof_focus_point": 0,
-      "light_wrap_strength": 0,
-      "promist_strength": 0.01,
-      "halation_strength": 0.1,
-      "chromatic_aberration": 0,
-      "vignette_intensity": 0.21,
-      "grain_power": 0.021,
-      "monochrome_grain": false,
-      "highlight_rolloff": 0.05,
-      "image": [
-        "1000",
-        0
-      ],
-      "depth_map": [
-        "1050:920",
-        0
-      ]
-    },
-    "class_type": "OpticalRealism",
-    "_meta": {
-      "title": "Optical Realism & Physics",
-      "aux_id": "skatardude10/ComfyUI-Optical-Realism",
-      "ver": "8d6c1e0ab1f45851c9d7bd850f7c9023238e338d"
-    }
-  },
-  "1050:919": {
-    "inputs": {
-      "resolution_level": 9,
-      "fov_x_degrees": 0,
-      "batch_size": 4,
-      "force_projection": true,
-      "apply_mask": true,
-      "refine_steps": 3,
-      "moge_model": [
-        "973",
-        0
-      ],
-      "image": [
-        "1000",
-        0
-      ]
-    },
-    "class_type": "MoGeInference",
-    "_meta": {
-      "title": "Klein_Run MoGe Inference",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
-  "1050:920": {
-    "inputs": {
-      "image": [
-        "1050:921",
-        0
-      ]
-    },
-    "class_type": "ImageInvert",
-    "_meta": {
-      "title": "Invert Image Colors",
-      "cnr_id": "comfy-core",
-      "ver": "0.19.5"
-    }
-  },
-  "1050:921": {
-    "inputs": {
-      "output": "depth",
-      "moge_geometry": [
-        "1050:919",
-        0
-      ]
-    },
-    "class_type": "MoGeRender",
-    "_meta": {
-      "title": "Render MoGe Geometry",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
   "1047:879": {
     "inputs": {
       "lens_distortion": -0.01,
@@ -3232,6 +3180,97 @@
       "output": "depth",
       "moge_geometry": [
         "1047:875",
+        0
+      ]
+    },
+    "class_type": "MoGeRender",
+    "_meta": {
+      "title": "Render MoGe Geometry",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1050:918": {
+    "inputs": {
+      "lens_distortion": 0,
+      "color_temperature": -0.2,
+      "tint": -0.05,
+      "atmosphere_enabled": true,
+      "haze_strength": 0,
+      "lift_blacks": 0.09999999999999999,
+      "depth_offset": 0,
+      "f_stop": "Manual",
+      "dof_intensity": 0,
+      "dof_auto_focus": false,
+      "dof_sharpness_radius": 0,
+      "dof_focus_point": 0,
+      "light_wrap_strength": 0,
+      "promist_strength": 0.01,
+      "halation_strength": 0.1,
+      "chromatic_aberration": 0,
+      "vignette_intensity": 0.21,
+      "grain_power": 0.021,
+      "monochrome_grain": false,
+      "highlight_rolloff": 0.05,
+      "image": [
+        "1000",
+        0
+      ],
+      "depth_map": [
+        "1050:920",
+        0
+      ]
+    },
+    "class_type": "OpticalRealism",
+    "_meta": {
+      "title": "Optical Realism & Physics",
+      "aux_id": "skatardude10/ComfyUI-Optical-Realism",
+      "ver": "8d6c1e0ab1f45851c9d7bd850f7c9023238e338d"
+    }
+  },
+  "1050:919": {
+    "inputs": {
+      "resolution_level": 9,
+      "fov_x_degrees": 0,
+      "batch_size": 4,
+      "force_projection": true,
+      "apply_mask": true,
+      "refine_steps": 3,
+      "moge_model": [
+        "973",
+        0
+      ],
+      "image": [
+        "1000",
+        0
+      ]
+    },
+    "class_type": "MoGeInference",
+    "_meta": {
+      "title": "Klein_Run MoGe Inference",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1050:920": {
+    "inputs": {
+      "image": [
+        "1050:921",
+        0
+      ]
+    },
+    "class_type": "ImageInvert",
+    "_meta": {
+      "title": "Invert Image Colors",
+      "cnr_id": "comfy-core",
+      "ver": "0.19.5"
+    }
+  },
+  "1050:921": {
+    "inputs": {
+      "output": "depth",
+      "moge_geometry": [
+        "1050:919",
         0
       ]
     },
