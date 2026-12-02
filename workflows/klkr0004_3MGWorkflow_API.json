@@ -1955,7 +1955,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "CyberRealistic_Krea2_V4.0_fp8_e4m3.safetensors",
+      "unet_name": "Kreamania_v8c_fp8_e4m3fn.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
