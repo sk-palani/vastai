@@ -2007,13 +2007,13 @@
         "933",
         0
       ],
-      "steps": 12,
+      "steps": 23,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
       "scheduler": "simple",
-      "start_at_step": 8,
+      "start_at_step": 19,
       "end_at_step": 999,
-      "return_with_leftover_noise": "enable",
+      "return_with_leftover_noise": "disable",
       "model": [
         "1471",
         0
