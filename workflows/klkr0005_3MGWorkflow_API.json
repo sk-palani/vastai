@@ -1939,7 +1939,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "Kreamania_v8c_fp8_e4m3fn.safetensors",
+      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2227,7 +2227,7 @@
       ],
       "font": "DSEG14Classic-Bold.ttf",
       "size": 32,
-      "color": "#C23E73FF",
+      "color": "#E65747FF",
       "background_color": "#00000000",
       "shadow_distance": 0,
       "shadow_blur": 0,
