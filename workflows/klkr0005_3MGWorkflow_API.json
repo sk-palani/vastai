@@ -1958,7 +1958,7 @@
       ],
       "steps": 19,
       "cfg": 1,
-      "sampler_name": "dpmpp_sde",
+      "sampler_name": "dpmpp_2m_sde",
       "scheduler": "sgm_uniform",
       "start_at_step": 14,
       "end_at_step": 999,
@@ -3378,7 +3378,7 @@
   },
   "1762": {
     "inputs": {
-      "text": "\n{{INSTRUCTIONS}} \n\nRemove all digital text, watermarks, logos, signatures, lettering and UI elements. Reconstruct only those areas by continuing the surrounding textures and lighting seamlessly.\n\nRemove all other people in the background (including partial and distant figures). Reconstruct the background naturally where they were removed.\n\nStrictly preserve the main subject and the main subject’s complete reflection in any mirrors or reflective surfaces. Do not touch or alter the main subject’s reflection.\n\nPreserve original sharpness, skin texture, clothing details, jewellery, body paint, makeup, haze and film grain.\n\n\nChange underlying skin pigmentation to natural South Indian  brown with neutral-to-muted olive-brown undertone. Keep it rich and moderately saturated without red, orange, golden, rosy, pink, copper, grey, or ashy tones. Apply evenly to all exposed skin while preserving original brightness, lighting, highlights, shadows, contrast, and 3D form.\n\nPreserve all skin texture, pores, sweat, water droplets, moisture, wet sheen, body paint, and surface details exactly.   Adjust only clearly visible skin through transparent/translucent fabric — leave the fabric completely unchanged.\n\nChange hair color to natural deep black. Preserve exact hairstyle, volume, texture, strands, highlights, and any wet appearance.\n\nChange the iris color to  Deep Brown"
+      "text": "\n{{INSTRUCTIONS}} \n\nRemove all digital text, watermarks, logos, signatures, lettering and UI elements. Reconstruct only those areas by continuing the surrounding textures and lighting seamlessly.\n\nRemove all other people in the background (including partial and distant figures). Reconstruct the background naturally where they were removed.\n\nStrictly preserve the main subject and the main subject’s   reflection in any  reflective surfaces.  \n\nPreserve original sharpness, skin texture, clothing details, jewellery, body paint, makeup, haze and film grain.\n\n\nChange underlying skin pigmentation to natural South Indian  brown with neutral-to-muted olive-brown undertone. Keep it rich and moderately saturated without red, orange, golden, rosy, pink, copper, grey, or ashy tones. Apply evenly to all exposed skin while preserving original brightness, lighting, highlights, shadows, contrast, and 3D form.\n\nPreserve all skin texture, pores, sweat, water droplets, moisture, wet sheen, body paint, and surface details exactly. Adjust only clearly visible skin through transparent/translucent fabric — leave the fabric completely unchanged.\n\nChange hair color to natural deep black. Preserve exact hairstyle, volume, texture, strands, highlights, and any wet appearance.\n\nChange the iris color to  Deep Brown"
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
