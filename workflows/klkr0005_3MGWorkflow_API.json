@@ -1707,7 +1707,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v1_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwog0t924808\",\"name\":\"loras/krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwog0t924808\",\"name\":\"loras/krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -2249,7 +2249,7 @@
       ],
       "font": "DSEG14Classic-Bold.ttf",
       "size": 32,
-      "color": "#31AAA9FF",
+      "color": "#60C1E5FF",
       "background_color": "#00000000",
       "shadow_distance": 0,
       "shadow_blur": 0,
