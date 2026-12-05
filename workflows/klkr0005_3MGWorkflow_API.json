@@ -1648,6 +1648,28 @@
       "ver": "2.24.0"
     }
   },
+  "1232": {
+    "inputs": {
+      "strength": 0.6,
+      "method": "lab",
+      "invert_mask": false,
+      "reference_mode": "reference",
+      "image": [
+        "1443",
+        0
+      ],
+      "reference": [
+        "1245",
+        0
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_ColorMatch",
+    "_meta": {
+      "title": "Color Match 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "9cc91ffba8e76b3e8a4505bea6c7c72d7a8856a2"
+    }
+  },
   "1245": {
     "inputs": {
       "any_03": [
@@ -2088,7 +2110,7 @@
       "gallery": "off",
       "bit_depth": "8-bit",
       "images": [
-        "1443",
+        "1232",
         0
       ]
     },
@@ -2656,7 +2678,7 @@
   "1476": {
     "inputs": {
       "any_01": [
-        "1443",
+        "1232",
         0
       ],
       "any_02": [
