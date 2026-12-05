@@ -333,7 +333,7 @@
   },
   "1013": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"}]",
+      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1342,7 +1342,7 @@
   },
   "1183": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"RealSkin.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"RealSkin.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1686,7 +1686,7 @@
   },
   "1249": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":1,\"strength_clip\":1.1,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"consistency\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":0.65,\"strength_clip\":0.65,\"enabled\":true,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-3,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"RealSkin.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":1.1,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"consistency\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":0.65,\"strength_clip\":0.65,\"enabled\":true,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-3,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"RealSkin.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -2249,7 +2249,7 @@
       ],
       "font": "DSEG14Classic-Bold.ttf",
       "size": 32,
-      "color": "#E65747FF",
+      "color": "#31AAA9FF",
       "background_color": "#00000000",
       "shadow_distance": 0,
       "shadow_blur": 0,
