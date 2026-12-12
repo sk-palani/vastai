@@ -43,7 +43,8 @@ LOG_TS=$(date '+%Y-%m-%d %H:%M:%S')
 #DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0002_3MGWorkflow_API.json"
 #DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0003_3MGWorkflow_API.json"
 #DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0004_3MGWorkflow_API.json"
-DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0005_3MGWorkflow_API.json"
+#DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0005_3MGWorkflow_API.json"
+DEFAULT_WORKFLOW="https://raw.githubusercontent.com/sk-palani/vastai/refs/heads/main/workflows/klkr0006_3MGWorkflow_API.json"
 
 wget -O "${WORKFLOW_FILE}" "${DEFAULT_WORKFLOW}"
 echo "Hash : " "$(md5sum ${WORKFLOW_FILE})"
