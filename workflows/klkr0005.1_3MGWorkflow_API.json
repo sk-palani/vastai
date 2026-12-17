@@ -581,7 +581,7 @@
   },
   "1048": {
     "inputs": {
-      "balance": 0.4,
+      "balance": 0.30000000000000004,
       "replace_mode": "channel_mean",
       "skip_bos": true,
       "active_end_override": 0,
@@ -777,7 +777,7 @@
   },
   "1108": {
     "inputs": {
-      "text": "{{PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\n"
+      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nChange body proportions to natural 36D bust, 29-inch waist, and 36-inch hips. Adjust overall build accordingly for realistic anatomy. Keep original pose, posture, and camera perspective. Only adapt existing clothing contours to the new shape —\n\n\n"
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -1423,7 +1423,7 @@
   },
   "1232": {
     "inputs": {
-      "strength": 0.6,
+      "strength": 0.15,
       "method": "lab",
       "invert_mask": false,
       "reference_mode": "reference",
@@ -1459,7 +1459,7 @@
   },
   "1249": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":1.1,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"consistency\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":0.65,\"strength_clip\":0.65,\"enabled\":true,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-3,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"RealSkin.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":1.1,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"consistency\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":0.65,\"strength_clip\":0.65,\"enabled\":true,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-3,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"RealSkin.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1480,7 +1480,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1751,7 +1751,7 @@
         "933",
         0
       ],
-      "steps": 11,
+      "steps": 13,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
       "scheduler": "sgm_uniform",
@@ -1785,7 +1785,7 @@
   "1289": {
     "inputs": {
       "prompt": [
-        "1308",
+        "1868",
         0
       ],
       "negative_prompt": [
@@ -1877,6 +1877,96 @@
       "title": "Replace Text",
       "cnr_id": "comfy-core",
       "ver": "0.44.2"
+    }
+  },
+  "1313": {
+    "inputs": {
+      "name": "the face",
+      "several": "the biggest",
+      "grow": 0,
+      "soften": 0,
+      "if_nothing": "empty mask",
+      "preview": true,
+      "threshold": 0.7,
+      "fill_holes": true,
+      "free_vram": true,
+      "image": [
+        "1245",
+        0
+      ],
+      "model": [
+        "1322",
+        0
+      ],
+      "clip": [
+        "1322",
+        1
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_MaskByName",
+    "_meta": {
+      "title": "Klein_Mask by Name 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.26.2"
+    }
+  },
+  "1319": {
+    "inputs": {
+      "text": [
+        "1867:1863",
+        0
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_ShowText",
+    "_meta": {
+      "title": "Show Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.26.2"
+    }
+  },
+  "1322": {
+    "inputs": {
+      "ckpt_name": "sam3.1_multiplex_fp16.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "SAM3 model",
+      "cnr_id": "comfy-core",
+      "ver": "0.38.0"
+    }
+  },
+  "1324": {
+    "inputs": {
+      "context_factor": 1.2,
+      "blend_pixels": 16,
+      "output_multiple": 32,
+      "target_width": 0,
+      "target_height": 0,
+      "mask_grow": 0,
+      "mask_blur": 0,
+      "invert_mask": false,
+      "context_pixels": 0,
+      "target_megapixels": 0,
+      "rescale_algorithm": "bilinear",
+      "extend_left": 0,
+      "extend_right": 0,
+      "extend_up": 0,
+      "extend_down": 0,
+      "keep_inside": true,
+      "image": [
+        "1245",
+        0
+      ],
+      "mask": [
+        "1313",
+        0
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_CropForInpaint",
+    "_meta": {
+      "title": "Crop For Inpaint 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.26.2"
     }
   },
   "1336": {
@@ -3192,7 +3282,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#185adb"
+      "color": "#67d0c7"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
@@ -3244,6 +3334,25 @@
       "title": "Convert Text Case",
       "cnr_id": "comfy-core",
       "ver": "0.49.1"
+    }
+  },
+  "1868": {
+    "inputs": {
+      "string": [
+        "1308",
+        0
+      ],
+      "find": "{{FACE_PROMPT}}",
+      "replace": [
+        "1319",
+        0
+      ]
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
     }
   },
   "1842:1068": {
@@ -3556,6 +3665,133 @@
       "title": "Set Reference Latent",
       "cnr_id": "comfy-core",
       "ver": "0.8.2"
+    }
+  },
+  "1867:1860": {
+    "inputs": {
+      "string": [
+        "1867:1862",
+        0
+      ],
+      "regex_pattern": "\\r?\\n",
+      "replace": " ",
+      "case_insensitive": true,
+      "multiline": false,
+      "dotall": false,
+      "count": 0
+    },
+    "class_type": "RegexReplace",
+    "_meta": {
+      "title": "Replace Text (Regex)",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1867:1861": {
+    "inputs": {
+      "string": [
+        "1867:1860",
+        0
+      ],
+      "regex_pattern": "décolletage",
+      "replace": " deep cleavage",
+      "case_insensitive": true,
+      "multiline": false,
+      "dotall": false,
+      "count": 0
+    },
+    "class_type": "RegexReplace",
+    "_meta": {
+      "title": "Replace Text (Regex)",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1867:1862": {
+    "inputs": {
+      "string": [
+        "1867:1864",
+        0
+      ],
+      "find": "{{TRIGGER_WORDS}}",
+      "replace": ""
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1867:1863": {
+    "inputs": {
+      "text": [
+        "1867:1861",
+        0
+      ],
+      "case": "keep",
+      "whitespace": true,
+      "line_breaks": "one line",
+      "punctuation": true,
+      "ending": "keep",
+      "quotes": true
+    },
+    "class_type": "WASTextCleanup",
+    "_meta": {
+      "title": "Text Cleanup",
+      "cnr_id": "was-node-suite-comfyui",
+      "ver": "3.13.0"
+    }
+  },
+  "1867:1864": {
+    "inputs": {
+      "string": "\n{{PROMPT}}\n\n{{TRIGGER_WORDS}}",
+      "find": "{{PROMPT}}",
+      "replace": [
+        "1867:1866",
+        0
+      ]
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1867:1865": {
+    "inputs": {
+      "text": ""
+    },
+    "class_type": "AUSBOSS_NODES_Text",
+    "_meta": {
+      "title": "Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.20.4"
+    }
+  },
+  "1867:1866": {
+    "inputs": {
+      "model_name": "Qwen3-VL-4B-Instruct-Abliterated",
+      "quantization": "4-bit (VRAM-friendly)",
+      "attention_mode": "auto",
+      "preset_prompt": "🖼️ Simple Description",
+      "custom_prompt": "You are an expert facial-expression analyst and image-generation prompt writer.\n\nExamine the supplied cropped face and produce a precise description of its visible facial expression for use in photorealistic image generation.\n\nDescribe only observable facial characteristics. Do not identify the person, infer personality or invent emotions that are not supported by visible evidence.\n\n## ANALYSIS PRIORITIES\n\n1. **OVERALL EXPRESSION**\n   Identify the dominant visible expression. Distinguish neutral, attentive, relaxed, thoughtful, serious, curious, surprised, confused, sad, angry, amused, smiling and laughing expressions.\n\n2. **EYES AND EYELIDS — HIGHEST PRIORITY**\n   Describe whether the eyes are fully open, naturally open, partially closed, squinting or completely closed.\n   Describe eyelid position, eye openness, gaze direction and visible iris position. Distinguish relaxed eyes from wide-open, narrowed or expressive eyes.\n   Never assume that closed eyes should be opened or that open eyes should be closed.\n\n3. **MOUTH AND LIPS**\n   Describe whether the lips are closed, slightly parted or open. Identify smile intensity, mouth curvature, visible teeth, lip tension and whether the expression is a subtle smile, broad smile, grin or laughter.\n\n4. **EYEBROWS AND FOREHEAD**\n   Describe eyebrow position, curvature, elevation, furrowing and asymmetry. Capture visible tension or relaxation around the forehead.\n\n5. **CHEEKS AND FACIAL MUSCLES**\n   Describe cheek elevation, dimples, nasolabial folds, jaw relaxation, facial tension and subtle muscle movements that contribute to the expression.\n\n6. **EMOTIONAL CHARACTER**\n   Describe the apparent emotional quality only when supported by visible expression. Distinguish genuine amusement, gentle warmth, confidence, curiosity, contemplation and other recognisable emotional expressions. Avoid exaggerated interpretations.\n\n## EXPRESSION ACCURACY\n\n- Preserve the exact observed expression.\n- Pay attention to subtle differences between similar expressions.\n- Distinguish a closed-mouth smile from a neutral mouth.\n- Distinguish smiling eyes from merely open eyes.\n- Distinguish laughter from a simple open-mouth smile.\n- Preserve natural facial asymmetry.\n- Never impose a generic smile, neutral expression or direct gaze.\n- Do not change the original eye state or gaze direction.\n- If an important feature is obscured or unclear, do not guess.\n\n## OUTPUT FORMAT\n\nProduce one concise, natural English paragraph of approximately 30–55 words.\n\nWrite it as a descriptive image-generation prompt fragment, suitable for appending to an existing character prompt.\n\nDescribe the expression through its visible physical characteristics rather than relying solely on emotion labels.\n\nDo not describe identity, age, skin colour, hairstyle, makeup, clothing, accessories, background or lighting.\n\nDo not include headings, bullet points, classifications, confidence scores, explanations or analysis.\n\nReturn only the final facial-expression description.\n\n\n\nThe subject's name is \"v1dhya5\" ",
+      "max_tokens": 420,
+      "keep_model_loaded": false,
+      "seed": [
+        "933",
+        0
+      ],
+      "keep_last_prompt": false,
+      "image": [
+        "1324",
+        0
+      ]
+    },
+    "class_type": "AILab_QwenVL",
+    "_meta": {
+      "title": "Qwen3.5-Uncensored"
     }
   },
   "1020:857": {
