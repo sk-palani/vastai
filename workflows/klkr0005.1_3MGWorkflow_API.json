@@ -581,7 +581,7 @@
   },
   "1048": {
     "inputs": {
-      "balance": 0.30000000000000004,
+      "balance": 0.3,
       "replace_mode": "channel_mean",
       "skip_bos": true,
       "active_end_override": 0,
@@ -777,7 +777,7 @@
   },
   "1108": {
     "inputs": {
-      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nChange body proportions to natural 36D bust, 29-inch waist, and 36-inch hips. Adjust overall build accordingly for realistic anatomy. Keep original pose, posture, and camera perspective. Only adapt existing clothing contours to the new shape —\n\n\n"
+      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nnatural feminine hourglass figure, full 36D breasts with soft natural shape and realistic weight, narrow 29-inch waist, wide 36-inch hips, pronounced hip-to-waist ratio, soft realistic anatomy, natural soft belly, smooth transitions between bust-waist-hips, subtle muscle tone, feminine curves with realistic volume and weight distribution\n\nkeep the exact original pose, posture, camera angle and framing. Only reshape the body proportions and adapt the existing clothing contours to fit the new silhouette smoothly and naturally. No new clothing, no pose changes."
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -1480,7 +1480,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -3282,7 +3282,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#67d0c7"
+      "color": "#9e52a7"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
