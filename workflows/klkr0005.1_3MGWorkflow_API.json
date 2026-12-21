@@ -775,50 +775,6 @@
       "ver": "2.20.4"
     }
   },
-  "1108": {
-    "inputs": {
-      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nnatural feminine hourglass figure, full heavy 36D breasts with soft realistic shape and natural weight, deep and well-defined cleavage, pronounced chest volume, narrow 29-inch waist, wide 36-inch hips, strong hip-to-waist ratio, soft realistic anatomy, natural soft belly, smooth feminine transitions\n\nstrictly preserve and enhance the original neckline, exposed chest area and cleavage from the reference. Keep the exact same amount of skin exposure and the same neckline shape. Only reshape the body proportions underneath while maintaining and slightly enhancing the existing cleavage and bust volume. Do not cover up, reduce, or flatten the cleavage.\n\nkeep the exact original pose, posture, camera angle and framing. Only adapt the existing clothing contours to the new fuller bust and hourglass silhouette."
-    },
-    "class_type": "AUSBOSS_NODES_Text",
-    "_meta": {
-      "title": "Krea Prompt - Template Text 🆎",
-      "cnr_id": "ausboss-nodes",
-      "ver": "2.20.4"
-    }
-  },
-  "1109": {
-    "inputs": {
-      "string": [
-        "1108",
-        0
-      ],
-      "find": "{{PROMPT}}",
-      "replace": [
-        "1116",
-        0
-      ]
-    },
-    "class_type": "StringReplace",
-    "_meta": {
-      "title": "Replace Text",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
-  "1116": {
-    "inputs": {
-      "any_02": [
-        "1840:1297",
-        0
-      ]
-    },
-    "class_type": "Any Switch (rgthree)",
-    "_meta": {
-      "title": "Any Switch (rgthree)",
-      "cnr_id": "rgthree-comfy",
-      "ver": "bc48c6aaeca87bedbc14245d89f9bc6be37a630e"
-    }
-  },
   "1123": {
     "inputs": {
       "resize_to_input": "false",
@@ -1239,7 +1195,7 @@
       "divisible_by": 16,
       "interpolation": "lanczos",
       "image": [
-        "1135",
+        "1969",
         0
       ]
     },
@@ -1480,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Candid_Amateur_iPhone_Krea2_v1.safetensors\",\"strength\":0.8,\"strength_clip\":0.25,\"enabled\":false,\"triggers\":\"cndamiph\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"SchmusRealism_SkinSlider.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1751,15 +1707,15 @@
         "933",
         0
       ],
-      "steps": 14,
+      "steps": 13,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
       "scheduler": "sgm_uniform",
-      "start_at_step": 7,
+      "start_at_step": 6,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
-        "1250",
+        "1926",
         0
       ],
       "positive": [
@@ -1785,7 +1741,7 @@
   "1289": {
     "inputs": {
       "prompt": [
-        "1868",
+        "1955",
         0
       ],
       "negative_prompt": [
@@ -1858,25 +1814,6 @@
       "title": "Image Save",
       "cnr_id": "was-node-suite-comfyui",
       "ver": "3.13.0"
-    }
-  },
-  "1308": {
-    "inputs": {
-      "string": [
-        "1109",
-        0
-      ],
-      "find": "{{KREA_TRIGGER_WORDS}}",
-      "replace": [
-        "1055",
-        0
-      ]
-    },
-    "class_type": "StringReplace",
-    "_meta": {
-      "title": "Replace Text",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
     }
   },
   "1313": {
@@ -2260,7 +2197,7 @@
       "contrast": 1,
       "saturation": 0,
       "image": [
-        "1198",
+        "1200:1178",
         0
       ]
     },
@@ -2282,7 +2219,7 @@
         0
       ],
       "on_true": [
-        "1198",
+        "1200:1178",
         0
       ]
     },
@@ -2509,11 +2446,11 @@
   },
   "1476": {
     "inputs": {
-      "any_01": [
+      "any_02": [
         "1232",
         0
       ],
-      "any_02": [
+      "any_03": [
         "1135",
         0
       ]
@@ -2668,26 +2605,6 @@
     "class_type": "ImageUpscaleWithModel",
     "_meta": {
       "title": "Upscale Image (using Model)",
-      "cnr_id": "comfy-core",
-      "ver": "0.46.3"
-    }
-  },
-  "1671": {
-    "inputs": {
-      "scheduler": "simple",
-      "steps": 9,
-      "denoise": [
-        "1150",
-        0
-      ],
-      "model": [
-        "1250",
-        0
-      ]
-    },
-    "class_type": "BasicScheduler",
-    "_meta": {
-      "title": "krea_BasicScheduler",
       "cnr_id": "comfy-core",
       "ver": "0.46.3"
     }
@@ -3336,25 +3253,6 @@
       "ver": "0.49.1"
     }
   },
-  "1868": {
-    "inputs": {
-      "string": [
-        "1308",
-        0
-      ],
-      "find": "{{FACE_PROMPT}}",
-      "replace": [
-        "1319",
-        0
-      ]
-    },
-    "class_type": "StringReplace",
-    "_meta": {
-      "title": "Replace Text",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
   "1877": {
     "inputs": {
       "string_a": [
@@ -3593,6 +3491,140 @@
       "title": "Concatenate Text",
       "cnr_id": "comfy-core",
       "ver": "0.49.3"
+    }
+  },
+  "1926": {
+    "inputs": {
+      "lora_name": "SchmusRealism_SkinSlider.safetensors",
+      "strength_model": 0.8456640625000006,
+      "model": [
+        "1250",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "krea_Skin slider (-1 retouch, +1 texture)",
+      "cnr_id": "comfy-core",
+      "ver": "0.49.3"
+    }
+  },
+  "1948": {
+    "inputs": {
+      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nChange body proportions to natural 36D bust, 29-inch waist and 36-inch hips. Adjust thighs and overall build for realistic anatomy. Only adapt existing clothing contours to the new shape — do not redesign the outfit.\n\nChange underlying skin pigmentation to natural South Indian dark brown with neutral-to-muted olive-brown undertone. Keep rich, moderately saturated brown without red, orange, golden, rosy or ashy tones. Apply evenly to all exposed skin while preserving original brightness, lighting, highlights, shadows and 3D form.\n\nAdd a small black mole on the left breast and a small black mole on the chin. Keep them natural and consistent with the skin tone and lighting.\n\nChange hair to natural deep black. Preserve exact hairstyle, volume, texture and any wet appearance.\n\nPreserve exact facial identity, expression, eyes, existing makeup, pose, clothing, fabric details, wet skin texture, jewellery, haze and film grain. Do not beautify, retouch, smooth or alter anything else."
+    },
+    "class_type": "AUSBOSS_NODES_Text",
+    "_meta": {
+      "title": "Krea Prompt - Template Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.20.4"
+    }
+  },
+  "1949": {
+    "inputs": {
+      "string": [
+        "1948",
+        0
+      ],
+      "find": "{{PROMPT}}",
+      "replace": [
+        "1951",
+        0
+      ]
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1951": {
+    "inputs": {
+      "any_02": [
+        "1840:1297",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "bc48c6aaeca87bedbc14245d89f9bc6be37a630e"
+    }
+  },
+  "1953": {
+    "inputs": {
+      "string": [
+        "1949",
+        0
+      ],
+      "find": "{{KREA_TRIGGER_WORDS}}",
+      "replace": [
+        "1055",
+        0
+      ]
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1955": {
+    "inputs": {
+      "string": [
+        "1953",
+        0
+      ],
+      "find": "{{FACE_PROMPT}}",
+      "replace": [
+        "1319",
+        0
+      ]
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1969": {
+    "inputs": {
+      "any_01": [
+        "1135",
+        0
+      ],
+      "any_02": [
+        "1664",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.2610300006"
+    }
+  },
+  "2040": {
+    "inputs": {
+      "any_01": [
+        "1232",
+        0
+      ],
+      "any_02": [
+        "1135",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.2610300006"
     }
   },
   "1842:1068": {
@@ -4277,6 +4309,97 @@
       "output": "depth",
       "moge_geometry": [
         "1049:913",
+        0
+      ]
+    },
+    "class_type": "MoGeRender",
+    "_meta": {
+      "title": "Render MoGe Geometry",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1200:1178": {
+    "inputs": {
+      "lens_distortion": -0.001,
+      "color_temperature": -0.01,
+      "tint": -0.05,
+      "atmosphere_enabled": true,
+      "haze_strength": 0,
+      "lift_blacks": 0.09999999999999999,
+      "depth_offset": 0,
+      "f_stop": "Manual",
+      "dof_intensity": 0,
+      "dof_auto_focus": false,
+      "dof_sharpness_radius": 0,
+      "dof_focus_point": 0,
+      "light_wrap_strength": 0,
+      "promist_strength": 0.01,
+      "halation_strength": 0.1,
+      "chromatic_aberration": 0,
+      "vignette_intensity": 0.21000000000000008,
+      "grain_power": 0.021000000000000005,
+      "monochrome_grain": true,
+      "highlight_rolloff": 0.05,
+      "image": [
+        "1198",
+        0
+      ],
+      "depth_map": [
+        "1200:1180",
+        0
+      ]
+    },
+    "class_type": "OpticalRealism",
+    "_meta": {
+      "title": "Optical Realism & Physics",
+      "aux_id": "skatardude10/ComfyUI-Optical-Realism",
+      "ver": "8d6c1e0ab1f45851c9d7bd850f7c9023238e338d"
+    }
+  },
+  "1200:1179": {
+    "inputs": {
+      "resolution_level": 9,
+      "fov_x_degrees": 0,
+      "batch_size": 4,
+      "force_projection": true,
+      "apply_mask": true,
+      "refine_steps": 3,
+      "moge_model": [
+        "973",
+        0
+      ],
+      "image": [
+        "1198",
+        0
+      ]
+    },
+    "class_type": "MoGeInference",
+    "_meta": {
+      "title": "Klein_Run MoGe Inference",
+      "cnr_id": "comfy-core",
+      "ver": "0.44.2"
+    }
+  },
+  "1200:1180": {
+    "inputs": {
+      "image": [
+        "1200:1181",
+        0
+      ]
+    },
+    "class_type": "ImageInvert",
+    "_meta": {
+      "title": "Invert Image Colors",
+      "cnr_id": "comfy-core",
+      "ver": "0.19.5"
+    }
+  },
+  "1200:1181": {
+    "inputs": {
+      "output": "depth",
+      "moge_geometry": [
+        "1200:1179",
         0
       ]
     },
