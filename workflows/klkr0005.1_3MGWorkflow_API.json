@@ -333,7 +333,7 @@
   },
   "1013": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"}]",
+      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_lora_v5_klein.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -777,7 +777,7 @@
   },
   "1108": {
     "inputs": {
-      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nnatural feminine hourglass figure, full 36D breasts with soft natural shape and realistic weight, narrow 29-inch waist, wide 36-inch hips, pronounced hip-to-waist ratio, soft realistic anatomy, natural soft belly, smooth transitions between bust-waist-hips, subtle muscle tone, feminine curves with realistic volume and weight distribution\n\nkeep the exact original pose, posture, camera angle and framing. Only reshape the body proportions and adapt the existing clothing contours to fit the new silhouette smoothly and naturally. No new clothing, no pose changes."
+      "text": "{{PROMPT}}  \n{{FACE_PROMPT}}  \n\n{{KREA_TRIGGER_WORDS}}\n\nnatural feminine hourglass figure, full heavy 36D breasts with soft realistic shape and natural weight, deep and well-defined cleavage, pronounced chest volume, narrow 29-inch waist, wide 36-inch hips, strong hip-to-waist ratio, soft realistic anatomy, natural soft belly, smooth feminine transitions\n\nstrictly preserve and enhance the original neckline, exposed chest area and cleavage from the reference. Keep the exact same amount of skin exposure and the same neckline shape. Only reshape the body proportions underneath while maintaining and slightly enhancing the existing cleavage and bust volume. Do not cover up, reduce, or flatten the cleavage.\n\nkeep the exact original pose, posture, camera angle and framing. Only adapt the existing clothing contours to the new fuller bust and hourglass silhouette."
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -1480,7 +1480,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Famegrid-Spice-Preview-V2.safetensors\",\"strength\":1.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"famegrid\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"Candid_Amateur_iPhone_Krea2_v1.safetensors\",\"strength\":0.8,\"strength_clip\":0.25,\"enabled\":false,\"triggers\":\"cndamiph\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1550,7 +1550,7 @@
   },
   "1262": {
     "inputs": {
-      "file_prefix": "/kk_",
+      "file_prefix": "/kk",
       "time_format": "%Y-%m-%d-%H%M%S",
       "output_folder": "%Y-%m-%d",
       "filetype": ""
@@ -1581,7 +1581,7 @@
       "delimiter": "",
       "clean_whitespace": true,
       "text_a": [
-        "1267",
+        "1923",
         0
       ],
       "text_b": [
@@ -1637,8 +1637,8 @@
   },
   "1267": {
     "inputs": {
-      "file_prefix": "",
-      "time_format": "%Y-%m-%d",
+      "file_prefix": "_",
+      "time_format": "_%Y-%m-%d",
       "output_folder": "",
       "filetype": ""
     },
@@ -1751,11 +1751,11 @@
         "933",
         0
       ],
-      "steps": 13,
+      "steps": 14,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
       "scheduler": "sgm_uniform",
-      "start_at_step": 6,
+      "start_at_step": 7,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
@@ -2212,7 +2212,7 @@
   },
   "1377": {
     "inputs": {
-      "text": "IDENTITY RECONSTRUCTION:\n\nRecreate the main subject to match the person represented by the active identity LoRA. The identity LoRA is the primary reference for the subject's facial identity, facial structure, characteristic appearance, body proportions and natural complexion.\n\nDo not simply preserve the source subject's original facial identity when it differs from the learned identity. Reconstruct the facial features to achieve a recognisable match to the identity LoRA while maintaining the original photographic composition.\n\n{{TRIGGER_WORDS}}\n\nFACIAL IDENTITY:\nMatch the characteristic facial appearance learned by the identity LoRA, including face shape, forehead, cheek structure, jawline, chin, nose, lips and natural facial proportions. Maintain realistic anatomy and natural facial asymmetry. Do not beautify, idealise or artificially stylise the face.\n\nBODY PROPORTIONS:\nRecreate the subject's characteristic body proportions and natural silhouette as learned by the identity LoRA. Pay particular attention to the waist-to-hip relationship, pelvic width, hip shape and upper-body-to-lower-body proportions.\n\nMaintain realistic anatomy and natural body contours. Adapt the existing clothing contours naturally to the corrected body shape without changing the garments or inventing additional clothing.\n\nSKIN COMPLEXION:\nMatch the subject's characteristic complexion to the identity LoRA: a natural South Indian medium-dark brown complexion with a rich, balanced brown base and subtle neutral-to-olive undertone.\n\nThe complexion should be recognisably brown, not reddish, pink, magenta, copper, orange or excessively golden. Do not lighten, whiten, desaturate or artificially darken the prepared complexion.\n\nMaintain consistent underlying pigmentation across the face, forehead, ears, neck, shoulders, arms, hands and all other visible skin. Preserve natural variations caused by illumination.\n\nRetain the prepared image's skin texture, pores, pigmentation, sweat, water droplets, wet-skin sheen, highlights, specular reflections, shadows and three-dimensional appearance. Do not flatten or smooth the skin.\n\nHAIR:\nPreserve the natural deep-black hair colour established during preparation. Retain the exact original hairstyle, hairline, shape, volume, individual strands, highlights, reflections and texture. Do not recolour, flatten or redesign the hair.\n\nFACIAL EXPRESSION AND EYES:\nPreserve the exact original facial expression and eye state. The input image takes priority for expression, gaze and eyelid position.\n\nMaintain intentional asymmetry, winks, squints and partially closed eyes. If the subject is winking, preserve the same eye closed and the other eye open. Do not transfer the wink, open a closed eye, close an open eye or symmetrise the eyes.\n\nPreserve original eyebrow positions, mouth shape, smile intensity and natural facial muscle movements.\n\nMAKEUP AND SKIN DETAILS:\nPreserve only the makeup and cosmetic details actually present in the prepared image. Do not invent, add or intensify eyeliner, kajal, eyeshadow, mascara, lipstick, artificial eyelashes or other makeup.\n\nPreserve existing makeup, body paint, coloured powder, pigments, decorative markings, sweat, perspiration, moisture, water droplets and wet-skin appearance exactly. Do not remove, fade, recolour or reinterpret these details.\n\nCLOTHING AND ACCESSORIES:\nPreserve the exact original outfit, garment coverage, construction, colours, fabric texture, weave, patterns, embroidery, borders, stitching, folds, pleats and transparency.\n\nDo not invent, add, extend, remove, replace or redesign garments. Do not cover originally exposed skin with additional fabric or expose areas that were originally covered.\n\nWhere body proportions change, adapt the existing garment contours naturally while retaining the original garment design and appearance.\n\nPreserve all jewellery, accessories and decorative details. Do not invent additional ornaments or modify existing ones.\n\nBACKGROUND AND COMPOSITION:\nPreserve the original environment, background, lighting, shadows, reflections, camera perspective, framing and overall composition.\n\nRemove people other than the main subject. Reconstruct only the areas they occupied, continuing the surrounding environment naturally.\n\nRemove unwanted letterboxing, black or white borders, empty margins and screenshot interface elements, including Android status bars, navigation bars, icons and system overlays. Extend the existing background naturally into these areas.\n\nRemove visible digital text overlays, watermarks, logos, signatures and typography. Reconstruct only the affected areas while preserving surrounding scenery and genuine physical details.\n\nSTRICT PRESERVATION:\nThe identity LoRA determines the subject's identity, facial anatomy, body proportions and characteristic complexion.\n\nThe prepared input image determines the original expression, eye state, pose, hairstyle, makeup, clothing, jewellery, lighting, background and composition.\n\nOnly make the changes explicitly requested above. Do not beautify, over-smooth, artificially sharpen, stylise or introduce unnecessary details.\n\nThe final image should look like a naturally photographed representation of the identity LoRA's subject in the original scene, rather than a newly invented composition.\n"
+      "text": "IDENTITY RECONSTRUCTION:\n\nRecreate the main subject to match the person represented by the active identity LoRA v1dhya5 . The identity LoRA is the primary reference for the subject's facial identity, facial structure, characteristic appearance, body proportions and natural complexion.\n\nDo not simply preserve the source subject's original facial identity when it differs from the learned identity. Reconstruct the facial features to achieve a recognisable match to the identity LoRA while maintaining the original photographic composition.\n\n{{TRIGGER_WORDS}}\n\nFACIAL IDENTITY:\nMatch the characteristic facial appearance learned by the identity LoRA, including face shape, forehead, cheek structure, jawline, chin, nose, lips and natural facial proportions. Maintain realistic anatomy and natural facial asymmetry. Do not beautify, idealise or artificially stylise the face.\n\nBODY PROPORTIONS:\nRecreate the subject's characteristic body proportions and natural silhouette as learned by the identity LoRA. Pay particular attention to the waist-to-hip relationship, pelvic width, hip shape and upper-body-to-lower-body proportions.\n\nMaintain realistic anatomy and natural body contours. Adapt the existing clothing contours naturally to the corrected body shape without changing the garments or inventing additional clothing.\n\nSKIN COMPLEXION:\nMatch the subject's characteristic complexion to the identity LoRA: a natural South Indian medium-dark brown complexion with a rich, balanced brown base and subtle neutral-to-olive undertone.\n\nThe complexion should be recognisably brown, not reddish, pink, magenta, copper, orange or excessively golden. Do not lighten, whiten, desaturate or artificially darken the prepared complexion.\n\nMaintain consistent underlying pigmentation across the face, forehead, ears, neck, shoulders, arms, hands and all other visible skin. Preserve natural variations caused by illumination.\n\nRetain the prepared image's skin texture, pores, pigmentation, sweat, water droplets, wet-skin sheen, highlights, specular reflections, shadows and three-dimensional appearance. Do not flatten or smooth the skin.\n\nHAIR:\nPreserve the natural deep-black hair colour established during preparation. Retain the exact original hairstyle, hairline, shape, volume, individual strands, highlights, reflections and texture. Do not recolour, flatten or redesign the hair.\n\nFACIAL EXPRESSION AND EYES:\nPreserve the exact original facial expression and eye state. The input image takes priority for expression, gaze and eyelid position.\n\nMaintain intentional asymmetry, winks, squints and partially closed eyes. If the subject is winking, preserve the same eye closed and the other eye open. Do not transfer the wink, open a closed eye, close an open eye or symmetrise the eyes.\n\nPreserve original eyebrow positions, mouth shape, smile intensity and natural facial muscle movements.\n\nMAKEUP AND SKIN DETAILS:\nPreserve only the makeup and cosmetic details actually present in the prepared image. Do not invent, add or intensify eyeliner, kajal, eyeshadow, mascara, lipstick, artificial eyelashes or other makeup.\n\nPreserve existing makeup, body paint, coloured powder, pigments, decorative markings, sweat, perspiration, moisture, water droplets and wet-skin appearance exactly. Do not remove, fade, recolour or reinterpret these details.\n\nCLOTHING AND ACCESSORIES:\nPreserve the exact original outfit, garment coverage, construction, colours, fabric texture, weave, patterns, embroidery, borders, stitching, folds, pleats and transparency.\n\nDo not invent, add, extend, remove, replace or redesign garments. Do not cover originally exposed skin with additional fabric or expose areas that were originally covered.\n\nWhere body proportions change, adapt the existing garment contours naturally while retaining the original garment design and appearance.\n\nPreserve all jewellery, accessories and decorative details. Do not invent additional ornaments or modify existing ones.\n\nBACKGROUND AND COMPOSITION:\nPreserve the original environment, background, lighting, shadows, reflections, camera perspective, framing and overall composition.\n\nRemove people other than the main subject. Reconstruct only the areas they occupied, continuing the surrounding environment naturally.\n\nRemove unwanted letterboxing, black or white borders, empty margins and screenshot interface elements, including Android status bars, navigation bars, icons and system overlays. Extend the existing background naturally into these areas.\n\nRemove visible digital text overlays, watermarks, logos, signatures and typography. Reconstruct only the affected areas while preserving surrounding scenery and genuine physical details.\n\nSTRICT PRESERVATION:\nThe identity LoRA determines the subject's identity, facial anatomy, body proportions and characteristic complexion.\n\nThe prepared input image determines the original expression, eye state, pose, hairstyle, makeup, clothing, jewellery, lighting, background and composition.\n\nOnly make the changes explicitly requested above. Do not beautify, over-smooth, artificially sharpen, stylise or introduce unnecessary details.\n\nThe final image should look like a naturally photographed representation of the identity LoRA's subject in the original scene, rather than a newly invented composition.\n"
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -2366,7 +2366,7 @@
   "1456": {
     "inputs": {
       "OutputDirectory": [
-        "1462",
+        "1877",
         0
       ],
       "OverwriteFile": [
@@ -2389,7 +2389,7 @@
   "1458": {
     "inputs": {
       "text": [
-        "1454",
+        "1877",
         0
       ]
     },
@@ -2434,7 +2434,7 @@
     "inputs": {
       "string_a": "Inputs/Processed/",
       "string_b": [
-        "1267",
+        "1923",
         0
       ],
       "delimiter": ""
@@ -2846,7 +2846,7 @@
   },
   "1707": {
     "inputs": {
-      "text": "restore the image quality, remove any compression artefacts, remove any haze and soft edges, enrich the original with new intricate detail in all textures and surfaces createing a professional photorealistic photograph with natral lighting and skin texture,\n\nGently adjust the facial skin tone to match the existing complexion visible on the neck, shoulders and exposed arms.\n\nUse the body's visible complexion as the sole colour reference. Bring the face into natural agreement with the body in overall skin tone, hue and saturation. Do not darken or recolour the body to achieve this match.\n\nPreserve natural facial shadows, highlights, subtle pigmentation, realistic skin texture and fine pores. Avoid excessive lightening, whitening, bleaching, artificial golden tones or uniformly painted skin. The face and body should appear naturally consistent under the same lighting.\n\nMake the lighting dramatic and slightly dark,"
+      "text": "v1dhya5, restore the image quality, remove any compression artefacts, remove any haze and soft edges, enrich the original with new intricate detail in all textures and surfaces createing a professional photorealistic photograph with natral lighting and skin texture,\n\nGently adjust the facial skin tone to match the existing complexion visible on the neck, shoulders and exposed arms.\n\nUse the body's visible complexion as the sole colour reference. Bring the face into natural agreement with the body in overall skin tone, hue and saturation. Do not darken or recolour the body to achieve this match.\n\nPreserve natural facial shadows, highlights, subtle pigmentation, realistic skin texture and fine pores. Avoid excessive lightening, whitening, bleaching, artificial golden tones or uniformly painted skin. The face and body should appear naturally consistent under the same lighting.\n\nMake the lighting dramatic and slightly dark,"
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -3353,6 +3353,246 @@
       "title": "Replace Text",
       "cnr_id": "comfy-core",
       "ver": "0.44.2"
+    }
+  },
+  "1877": {
+    "inputs": {
+      "string_a": [
+        "1462",
+        0
+      ],
+      "string_b": [
+        "1252",
+        4
+      ],
+      "delimiter": "/"
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.46.3"
+    }
+  },
+  "1888": {
+    "inputs": {
+      "delimiter": "/",
+      "clean_whitespace": [
+        "1454",
+        0
+      ],
+      "text_a": "Processed",
+      "text_b": [
+        "1923",
+        0
+      ],
+      "text_c": [
+        "1252",
+        4
+      ],
+      "text_d": "/",
+      "text_e": "",
+      "text_f": "",
+      "text_g": "",
+      "text_h": "",
+      "text_i": "",
+      "text_j": "",
+      "text_k": "",
+      "text_l": "",
+      "text_m": "",
+      "text_n": "",
+      "text_o": "",
+      "text_p": "",
+      "text_q": "",
+      "text_r": "",
+      "text_s": "",
+      "text_t": "",
+      "text_u": "",
+      "text_v": "",
+      "text_w": "",
+      "text_x": ""
+    },
+    "class_type": "Text Concatenate",
+    "_meta": {
+      "title": "Text Concatenate",
+      "cnr_id": "was-node-suite-comfyui",
+      "ver": "3.18.7"
+    }
+  },
+  "1892": {
+    "inputs": {
+      "prefix": "",
+      "suffix": "",
+      "input": [
+        "1468",
+        0
+      ]
+    },
+    "class_type": "SomethingToString",
+    "_meta": {
+      "title": "Something To String",
+      "cnr_id": "comfyui-kjnodes",
+      "ver": "1.5.6"
+    }
+  },
+  "1894": {
+    "inputs": {
+      "text": [
+        "1888",
+        0
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_ShowText",
+    "_meta": {
+      "title": "Show Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.29.0"
+    }
+  },
+  "1896": {
+    "inputs": {
+      "text": [
+        "1252",
+        4
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_ShowText",
+    "_meta": {
+      "title": "Show Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.32.0"
+    }
+  },
+  "1899": {
+    "inputs": {
+      "delimiter": "_",
+      "clean_whitespace": true,
+      "text_a": [
+        "1892",
+        0
+      ],
+      "text_b": [
+        "1252",
+        1
+      ],
+      "text_c": "",
+      "text_d": "",
+      "text_e": "",
+      "text_f": "",
+      "text_g": "",
+      "text_h": "",
+      "text_i": "",
+      "text_j": "",
+      "text_k": "",
+      "text_l": "",
+      "text_m": "",
+      "text_n": "",
+      "text_o": "",
+      "text_p": "",
+      "text_q": "",
+      "text_r": "",
+      "text_s": "",
+      "text_t": "",
+      "text_u": "",
+      "text_v": "",
+      "text_w": "",
+      "text_x": ""
+    },
+    "class_type": "Text Concatenate",
+    "_meta": {
+      "title": "Text Concatenate",
+      "cnr_id": "was-node-suite-comfyui",
+      "ver": "3.18.7"
+    }
+  },
+  "1900": {
+    "inputs": {
+      "text": [
+        "1899",
+        0
+      ]
+    },
+    "class_type": "AUSBOSS_NODES_ShowText",
+    "_meta": {
+      "title": "Show Text 🆎",
+      "cnr_id": "ausboss-nodes",
+      "ver": "2.29.0"
+    }
+  },
+  "1923": {
+    "inputs": {
+      "string": [
+        "1267",
+        0
+      ],
+      "find": "___",
+      "replace": ""
+    },
+    "class_type": "StringReplace",
+    "_meta": {
+      "title": "Replace Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.0"
+    }
+  },
+  "1924": {
+    "inputs": {
+      "root": "inputs",
+      "filename_prefix": [
+        "1888",
+        0
+      ],
+      "filename_delimiter": "_",
+      "filename_number_padding": 4,
+      "filename_number_start": false,
+      "extension": "jpeg",
+      "dpi": 300,
+      "quality": 100,
+      "optimize_image": true,
+      "lossless_webp": false,
+      "overwrite_mode": false,
+      "show_history": false,
+      "show_history_by_prefix": true,
+      "embed_workflow": true,
+      "gallery": "off",
+      "bit_depth": "8-bit",
+      "images": [
+        "1765",
+        0
+      ],
+      "filenames": [
+        "1899",
+        0
+      ],
+      "captions": [
+        "1925",
+        0
+      ]
+    },
+    "class_type": "Image Save",
+    "_meta": {
+      "title": "Image Save",
+      "cnr_id": "was-node-suite-comfyui",
+      "ver": "3.18.7"
+    }
+  },
+  "1925": {
+    "inputs": {
+      "string_a": [
+        "1840:1297",
+        0
+      ],
+      "string_b": [
+        "1319",
+        0
+      ],
+      "delimiter": "\\n"
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.49.3"
     }
   },
   "1842:1068": {
