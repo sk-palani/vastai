@@ -1823,7 +1823,7 @@
       "grow": 0,
       "soften": 0,
       "if_nothing": "empty mask",
-      "preview": true,
+      "preview": false,
       "threshold": 0.7,
       "fill_holes": true,
       "free_vram": true,
@@ -3882,7 +3882,7 @@
         "1085",
         0
       ],
-      "max_tokens": 420,
+      "max_tokens": 520,
       "keep_model_loaded": false,
       "seed": [
         "933",
