@@ -258,7 +258,7 @@
       "normalize_strength": 0.1,
       "preserve_original": 0,
       "preserve_mode": "blend_after",
-      "edit_text_weight": 1,
+      "edit_text_weight": 1.2000000000000002,
       "active_end_override": 0,
       "skip_bos": true,
       "debug": false,
@@ -561,9 +561,9 @@
       "magnitude": 1.1,
       "contrast": 0.15,
       "normalize_strength": 0.1,
-      "preserve_original": 0.5,
+      "preserve_original": 0.6000000000000001,
       "preserve_mode": "hybrid",
-      "edit_text_weight": 1.05,
+      "edit_text_weight": 1.2000000000000002,
       "active_end_override": 0,
       "skip_bos": true,
       "debug": false,
@@ -581,7 +581,7 @@
   },
   "1048": {
     "inputs": {
-      "balance": 0.4,
+      "balance": 0.3,
       "replace_mode": "channel_mean",
       "skip_bos": true,
       "active_end_override": 0,
@@ -1116,7 +1116,7 @@
   },
   "1183": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_klein_v6-000044.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":0.7,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"RealSkin.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwf73r08133\",\"name\":\"vidhyas_klein_v6-000044.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwf742me134\",\"name\":\"Flux2-Klein-Image-RestoreV1.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"Restore the quality in this image, add back realistic fine detail, restore the image quality, remove any compression artefacts, remove any haze and soft edges, enrich the original with new intricate detail in all textures and surfaces createing a professional photorealistic photograph with natral lighting and skin texture\"},{\"id\":\"rmwf8a5f0154\",\"name\":\"dramatic_dark_lighting.safetensors\",\"strength\":0.05,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"Make the lighting dramatic and slightly dark\"},{\"id\":\"rmwg4bp6l32\",\"name\":\"RealSkin.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1137,7 +1137,7 @@
   },
   "1186": {
     "inputs": {
-      "text": "Perform a subtle, high-quality photographic restoration of the input image. Treat the original image as the authoritative reference and preserve the subject's exact identity, facial features, face shape, age, expression, eye state, gaze direction, hairstyle, pose and body proportions. Preserve the original clothing, colours, fabric patterns, jewellery, accessories, background, framing, composition and lighting without alteration.\n\nImprove image clarity and photographic fidelity by gently recovering fine details that are already present in the source. Refine natural skin texture, realistic hair strands, fabric texture and the surface details of existing objects. Reduce visible compression artefacts, mild haze and unwanted softness while retaining natural tonal transitions and fine photographic grain.\n\nKeep the original skin complexion and colour balance unchanged, with consistent natural skin tones across the face, neck and body. Preserve existing shadows, highlights, skin pigmentation and natural imperfections. Maintain realistic photographic detail without excessive sharpening, artificial smoothness or a glossy appearance.\n\nDo not beautify, reshape, retouch or reinterpret the subject. Do not change facial expression or eye openness. Do not add, remove or redesign jewellery, accessories, clothing details, hair features or background elements. Do not invent details in obscured or indistinct areas. The result must look like the same original photograph, carefully restored with cleaner detail and natural realism.",
+      "text": "restore the image quality, remove any compression artefacts, remove any haze and soft edges, enrich the original with new intricate detail in all textures and surfaces createing a professional photorealistic photograph with natral lighting and skin texture,\n\nv1dhya5\n",
       "clip": [
         "1183",
         1
@@ -1436,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":1.1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"SchmusRealism_SkinSlider.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":0.9,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.7,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"SchmusRealism_SkinSlider.safetensors\",\"strength\":0.8,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1707,11 +1707,11 @@
         "933",
         0
       ],
-      "steps": 11,
+      "steps": 12,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "sgm_uniform",
-      "start_at_step": 6,
+      "scheduler": "simple",
+      "start_at_step": 8,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
@@ -1748,7 +1748,7 @@
         "1094",
         0
       ],
-      "vlm_reference": false,
+      "vlm_reference": true,
       "clip": [
         "1250",
         1
@@ -2464,7 +2464,7 @@
   },
   "1618": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-2,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"Capitan01R_Krea2_TextFusion_Refusal_Reduction_v2_FullRank.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmx46rqjm139\",\"name\":\"klein_slider_bust.safetensors\",\"strength\":5,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmx79hac023928\",\"name\":\"hip_size_slider_klein_9b_v1_0.safetensors\",\"strength\":5,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwmkjp6s1085\",\"name\":\"vidhyas_lora_v4_klein.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwmkjxmo1087\",\"name\":\"Flux2-Klein-9B-consistency-V2.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwmkk3921090\",\"name\":\"Flux2 Klein 9B Realistic Detail LoRA.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"srx_detail\"},{\"id\":\"rmwrdyo6b9754\",\"name\":\"SlenderV4-KLEIN.safetensors\",\"strength\":-2,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws4ohof2089\",\"name\":\"Capitan01R_Krea2_TextFusion_Refusal_Reduction_v2_FullRank.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmx46rqjm139\",\"name\":\"klein_slider_bust.safetensors\",\"strength\":5,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmx79hac023928\",\"name\":\"hip_size_slider_klein_9b_v1_0.safetensors\",\"strength\":5,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -2562,10 +2562,7 @@
       "width": 896,
       "height": 1192,
       "edge_length": 1024,
-      "megapixels": [
-        "952",
-        0
-      ],
+      "megapixels": 2.3,
       "scale_factor": 0.5,
       "keep_proportion": "stretch",
       "fill_color": "#000000",
@@ -3142,10 +3139,10 @@
         "933",
         0
       ],
-      "steps": 9,
+      "steps": 12,
       "cfg": 1,
-      "sampler_name": "er_sde",
-      "scheduler": "beta57",
+      "sampler_name": "dpmpp_2m_sde",
+      "scheduler": "sgm_uniform",
       "denoise": [
         "1150",
         0
@@ -3176,7 +3173,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#8a2be2"
+      "color": "#007022"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
@@ -3604,7 +3601,7 @@
   },
   "2053": {
     "inputs": {
-      "text": "Change body proportions to natural 36D bust, 29-inch waist and 36-inch hips. Adjust thighs and overall build for realistic anatomy. Only adapt existing clothing contours to the new shape — do not redesign the outfit.\n\nChange underlying skin pigmentation to natural South Indian dark brown with neutral-to-muted olive-brown undertone. Keep rich, moderately saturated brown without red, orange, golden, rosy or ashy tones. Apply evenly to all exposed skin while preserving original brightness, lighting, highlights, shadows and 3D form.\n\nChange hair to natural deep black. Preserve exact hairstyle, volume, texture and any wet appearance.\n\nPreserve exact facial identity, expression, eyes, existing makeup, pose, clothing, fabric details, wet skin texture, jewellery, haze and film grain. Do not beautify, retouch, smooth or alter anything else.\n\nSharp background details, deep depth of field, everything in focus, no bokeh, high micro-detail throughout the image."
+      "text": "natural feminine hourglass figure, full heavy 36D breasts with soft realistic shape and natural weight, deep and well-defined cleavage, pronounced chest volume, narrow 29-inch waist, wide 36-inch hips, strong hip-to-waist ratio, soft realistic anatomy, natural soft belly, smooth feminine transitions\n\nstrictly preserve and enhance the original neckline, exposed chest area and cleavage from the reference. Keep the exact same amount of skin exposure and the same neckline shape. Only reshape the body proportions underneath while maintaining and slightly enhancing the existing cleavage and bust volume. Do not cover up, reduce, or flatten the cleavage.\n\nkeep the exact original pose, posture, camera angle and framing. Only adapt the existing clothing contours to the new fuller bust and hourglass silhouette."
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -3906,7 +3903,7 @@
         "1085",
         0
       ],
-      "max_tokens": 480,
+      "max_tokens": 520,
       "keep_model_loaded": false,
       "seed": [
         "933",
