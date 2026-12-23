@@ -581,7 +581,7 @@
   },
   "1048": {
     "inputs": {
-      "balance": 0.39999999999999997,
+      "balance": 0.4,
       "replace_mode": "channel_mean",
       "skip_bos": true,
       "active_end_override": 0,
@@ -1690,7 +1690,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "Kreamania_v9_fp8_e4m3fn.safetensors",
+      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1707,11 +1707,11 @@
         "933",
         0
       ],
-      "steps": 13,
+      "steps": 11,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "beta57",
-      "start_at_step": 8,
+      "scheduler": "sgm_uniform",
+      "start_at_step": 6,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
@@ -3176,7 +3176,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#007022"
+      "color": "#8a2be2"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
@@ -3906,7 +3906,7 @@
         "1085",
         0
       ],
-      "max_tokens": 520,
+      "max_tokens": 480,
       "keep_model_loaded": false,
       "seed": [
         "933",
