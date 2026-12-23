@@ -256,8 +256,8 @@
       "magnitude": 1,
       "contrast": 0.1,
       "normalize_strength": 0.1,
-      "preserve_original": 0.4,
-      "preserve_mode": "hybrid",
+      "preserve_original": 0,
+      "preserve_mode": "blend_after",
       "edit_text_weight": 1,
       "active_end_override": 0,
       "skip_bos": true,
@@ -1690,7 +1690,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+      "unet_name": "Kreamania_v9_fp8_e4m3fn.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1707,11 +1707,11 @@
         "933",
         0
       ],
-      "steps": 11,
+      "steps": 13,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "sgm_uniform",
-      "start_at_step": 6,
+      "scheduler": "beta57",
+      "start_at_step": 8,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
@@ -2562,7 +2562,10 @@
       "width": 896,
       "height": 1192,
       "edge_length": 1024,
-      "megapixels": 2.3,
+      "megapixels": [
+        "952",
+        0
+      ],
       "scale_factor": 0.5,
       "keep_proportion": "stretch",
       "fill_color": "#000000",
@@ -2751,7 +2754,7 @@
       "enabled": true,
       "source_mode": "incoming image",
       "input_file": "",
-      "settings_json": "{\"adjustments\":{\"exposure\":0,\"contrast\":0,\"highlights\":0,\"shadows\":0,\"whites\":0,\"blacks\":0,\"temperature\":0,\"tint\":0,\"vibrance\":0,\"saturation\":0,\"texture\":0,\"clarity\":0,\"dehaze\":0},\"crop\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1},\"rotation\":0,\"resize\":null,\"format\":\"png\",\"quality\":95,\"bitDepth\":8,\"sharpening\":{\"enabled\":false,\"method\":\"usm\",\"amount\":40,\"radius\":0.75,\"threshold\":20,\"haloControl\":true,\"iterations\":20,\"damping\":20},\"grain\":{\"enabled\":true,\"strength\":6,\"iso\":820,\"gamma\":1},\"colorMixer\":{\"enabled\":false,\"channels\":{\"red\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"orange\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"yellow\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"green\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"aqua\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"blue\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"purple\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"magenta\":{\"hue\":0,\"saturation\":0,\"lightness\":0}}},\"skinTone\":{\"enabled\":true,\"hue\":0,\"saturation\":-7,\"lightness\":0,\"center\":30,\"width\":30,\"feather\":15,\"minSaturation\":0.08,\"minLightness\":0.02,\"maxLightness\":0.98,\"region\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1}}}",
+      "settings_json": "{\"adjustments\":{\"exposure\":0,\"contrast\":0,\"highlights\":0,\"shadows\":0,\"whites\":0,\"blacks\":0,\"temperature\":0,\"tint\":0,\"vibrance\":0,\"saturation\":0,\"texture\":0,\"clarity\":0,\"dehaze\":0},\"crop\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1},\"rotation\":0,\"resize\":null,\"format\":\"png\",\"quality\":95,\"bitDepth\":8,\"sharpening\":{\"enabled\":false,\"method\":\"usm\",\"amount\":40,\"radius\":0.75,\"threshold\":20,\"haloControl\":true,\"iterations\":20,\"damping\":20},\"grain\":{\"enabled\":true,\"strength\":6,\"iso\":820,\"gamma\":1},\"colorMixer\":{\"enabled\":true,\"channels\":{\"red\":{\"hue\":0,\"saturation\":-17,\"lightness\":0},\"orange\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"yellow\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"green\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"aqua\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"blue\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"purple\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"magenta\":{\"hue\":0,\"saturation\":0,\"lightness\":0}}},\"skinTone\":{\"enabled\":true,\"hue\":0,\"saturation\":-10,\"lightness\":0,\"center\":30,\"width\":30,\"feather\":15,\"minSaturation\":0.08,\"minLightness\":0.02,\"maxLightness\":0.98,\"region\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1}}}",
       "image": [
         "1049:912",
         0
