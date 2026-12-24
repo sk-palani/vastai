@@ -3173,7 +3173,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#007022"
+      "color": "#2990ff"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
