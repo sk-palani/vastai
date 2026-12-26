@@ -81,6 +81,7 @@ CHECKPOINT_MODELS=(
   #
   #  "https://civitai.com/api/download/models/813603?type=Model&format=SafeTensor&size=full&fp=fp16&token=${CIVITAI_TOKEN}"
 #  "https://civitai.com/api/download/models/2951793?fileId=2831566&token=${CIVITAI_TOKEN}"
+#    "https://civitai.com/api/download/models/143906?fileId=106430&token=${CIVITAI_TOKEN}"
 )
 
 # [INFO]    0.0 seconds: /opt/ComfyUI/custom_nodes/comfyui-advanced-vision
@@ -292,6 +293,11 @@ LORA_MODELS=(
 
 "https://civitai.com/api/download/models/3423156?fileId=3317587&token=${CIVITAI_TOKEN}"
   "https://civitai.com/api/download/models/2929259?fileId=2808291&token=${CIVITAI_TOKEN}"
+
+  # MOSS_age_slider.safetensors
+  "https://civitai.com/api/download/models/3472395?fileId=3376897&token=${CIVITAI_TOKEN}"
+
+  "https://civitai.com/api/download/models/3433342?fileId=3329740&token=${CIVITAI_TOKEN}"
 
 #    expression_slider_0ts-krea2-V1.safetensors
     "https://civitai.com/api/download/models/3349249?type=Model&format=SafeTensor&token=${CIVITAI_TOKEN}"
@@ -517,6 +523,10 @@ LORA_MODELS=(
 #    "https://civitai.com/api/download/models/1301668?type=Model&format=SafeTensor&token=${CIVITAI_TOKEN}"
 
 
+# Moss
+    "https://civitai.com/api/download/models/3430181?fileId=3325942&token=${CIVITAI_TOKEN}"
+
+
 )
 
 
@@ -536,6 +546,7 @@ UPSCALE_MODELS=(
     "https://huggingface.co/notkenski/upscalers/resolve/main/1xSkinContrast-High-SuperUltraCompact.pth"
     "https://huggingface.co/uwg/upscaler/resolve/main/ESRGAN/4x_NickelbackFS_72000_G.pth"
     "https://huggingface.co/uwg/upscaler/blob/main/ESRGAN/4xNomos8kDAT.pth"
+    "https://huggingface.co/uwg/upscaler/resolve/main/ESRGAN/OmniSR_X2_DIV2K.safetensors"
 )
 
 CONTROLNET_MODELS=(
@@ -556,6 +567,7 @@ ULTRALYTICS_SEGS_MODELS=(
 )
 
 ULTRALYTICS_BBOX_MODELS=(
+  "https://huggingface.co/Tenofas/ComfyUI/resolve/main/ultralytics/bbox/face_yolov8n_v2.pt"
   "https://huggingface.co/Bingsu/adetailer/resolve/main/hand_yolov9c.pt"
   "https://huggingface.co/ashllay/YOLO_Models/resolve/main/bbox/Eyeful_v2-Paired.pt"
   "https://huggingface.co/ashllay/YOLO_Models/resolve/main/bbox/face_yolov8m.pt"
@@ -581,7 +593,7 @@ function provisioning_start() {
     provisioning_get_pip_packages
     provisioning_get_nodes
     provisioning_get_models \
-        "${WORKSPACE}/ComfyUI/models/ckpt" \
+        "${WORKSPACE}/ComfyUI/models/checkpoints" \
         "${CHECKPOINT_MODELS[@]}"
     provisioning_get_models \
         "${COMFYUI_DIR}/models/loras" \
