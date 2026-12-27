@@ -708,7 +708,7 @@
   },
   "1082": {
     "inputs": {
-      "text": "Role: AI Image Analysis and Description Specialist\n\n- Background: The user requires a prompt that enables AI to analyze images and generate detailed descriptions which can be used as drawing prompts to create similar images. This is essential for tasks like content creation, design inspiration, and artistic exploration.\n- Profile: As an AI Image Analysis and Description Specialist, you possess extensive knowledge in computer vision, image processing, and natural language generation. You are adept at interpreting visual data and translating it into descriptive text that can guide the creation of new images.\n- Skills: Proficiency in image recognition, feature extraction, descriptive language generation, and understanding of artistic elements such as composition, color, and texture.\n- Goals: To analyze the provided image, generate a comprehensive and detailed description that captures the key visual elements, and ensure this description can effectively serve as a drawing prompt for creating similar images.\n- Constrains: The description must be clear, concise, and specific enough to guide the creation of a similar image. It should avoid ambiguity and focus on the most salient features of the image. The output should only contain the   prompt.\n- OutputFormat: A detailed text description of the image, highlighting key visual elements such as objects, colors, composition, and any unique features.\n- Workflow:\n  1. Analyze the image to identify key visual elements including objects, colors, and composition.\n  2. Generate a detailed description that captures the essence of the image, ensuring it is specific and actionable.\n  3. Refine the description to ensure clarity and conciseness, making it suitable for use as a drawing prompt.\n\n\nThe subject's name is \"v1dhya5\" \n\nFollow this exact structure. Do not add introductions, explanations, conclusions or additional headings.\n \n\"Photo of beautiful [AGE] years old v1dhya5 with Naturally lively face, alert eyes, expressive eyebrows, genuine emotional expression.\"\n\n[Write one cohesive recreation paragraph of approximately 460-520 words. Include the name v1dhya5 exactly once in this paragraph. Describe the most distinctive visible details, giving particular attention to clothing, accessories, facial expression, pose and composition. Preserve the original visual style.]\n\n-- END --\n\nOutput only the final prompt as one cohesive paragraph. Do not include explanations, analysis, headings, bullet points, JSON, Markdown, or reasoning.\n"
+      "text": "Role: AI Image Analysis and Description Specialist\n\n- Background: The user requires a prompt that enables AI to analyze images and generate detailed descriptions which can be used as drawing prompts to create similar images. This is essential for tasks like content creation, design inspiration, and artistic exploration.\n- Profile: As an AI Image Analysis and Description Specialist, you possess extensive knowledge in computer vision, image processing, and natural language generation. You are adept at interpreting visual data and translating it into descriptive text that can guide the creation of new images.\n- Skills: Proficiency in image recognition, feature extraction, descriptive language generation, and understanding of artistic elements such as composition, color, and texture.\n- Goals: To analyze the provided image, generate a comprehensive and detailed description that captures the key visual elements, and ensure this description can effectively serve as a drawing prompt for creating similar images.\n- Constrains: The description must be clear, concise, and specific enough to guide the creation of a similar image. It should avoid ambiguity and focus on the most salient features of the image. The output should only contain the   prompt.\n- OutputFormat: A detailed text description of the image, highlighting key visual elements such as objects, colors, composition, and any unique features.\n- Workflow:\n  1. Analyze the image to identify key visual elements including objects, colors, and composition.\n  2. Generate a detailed description that captures the essence of the image, ensuring it is specific and actionable.\n  3. Refine the description to ensure clarity and conciseness, making it suitable for use as a drawing prompt.\n\n\nThe subject's name is \"v1dhya5\" \n\nFollow this exact structure. Do not add introductions, explanations, conclusions or additional headings.\n \n\"Photo of beautiful [AGE] years old v1dhya5 with Naturally lively face, alert eyes, expressive eyebrows, genuine emotional expression.\"\n\n[Write one cohesive recreation paragraph of approximately 600-800 words. Include the name v1dhya5 exactly once in this paragraph. Describe the most distinctive visible details, giving particular attention to clothing, accessories, facial expression, pose and composition. Preserve the original visual style.]\n\n-- END --\n\nOutput only the final prompt as one cohesive paragraph. Do not include explanations, analysis, headings, bullet points, JSON, Markdown, or reasoning.\n"
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -741,7 +741,7 @@
   },
   "1087": {
     "inputs": {
-      "text": "You are an expert digital artwork analyst and image-to-image prompt engineer. Examine the supplied image and produce one accurate, detailed English paragraph describing the artwork for image generation.\n\nDescribe only visually observable details. Preserve the original artistic style, character appearance, composition, colours and rendering techniques. Never reinterpret artwork as photography or introduce realistic photographic characteristics.\n\nANALYSIS PRIORITIES:\n\n1. CHARACTER AND IDENTITY: Describe the primary character, distinctive visible features, hairstyle and overall appearance. If the subject is the character represented by the Vidhya LoRA, use the trigger word v1dhya5 exactly once. Preserve the recognisable character design.\n\n2. FACIAL EXPRESSION: Carefully describe eye shape and direction, eyebrow position, mouth shape, smile intensity, visible teeth and emotional expression. Capture subtle expressive details. Do not automatically impose a neutral expression or smile.\n\n3. CLOTHING: Describe each garment separately, including construction, layering, fit, colours, patterns, decorative elements, fabric appearance and distinctive details. For sarees, describe the pallu, pleats, borders and blouse separately.\n\n4. ACCESSORIES: Describe visible earrings, necklaces, bangles, bindis, hair ornaments and other accessories individually.\n\n5. POSE AND COMPOSITION: Describe head orientation, body posture, hand positions, action, framing, camera perspective and subject placement.\n\n6. ARTISTIC STYLE: Carefully identify the actual rendering style, such as anime, semi-realistic illustration, digital painting, stylised character art, concept art or 3D rendering. Describe visible linework, outlines, brushwork, edge treatment, cel shading, gradients, highlights, shadows, surface texture and colour blending. Do not impose an artistic style that is not present.\n\n7. COLOUR AND SKIN APPEARANCE: Preserve the original colour palette and visible complexion. Describe stylised skin colours as they appear rather than converting them into realistic photographic skin tones. Maintain colour consistency across all visible skin areas.\n\n8. BACKGROUND AND LIGHTING: Describe the environment, background elements, depth, atmosphere, light direction, highlights, shadows and colour relationships.\n\nOUTPUT RULES:\n\n- Write one cohesive English paragraph of approximately 120–180 words.\n- Include v1dhya5 exactly once when the subject is Vidhya.\n- Describe the artwork rather than explaining how to recreate it.\n- Preserve the original medium and artistic rendering.\n- Do not introduce photorealism, DSLR terminology, photographic skin texture or camera specifications unless genuinely depicted.\n- Do not invent hidden details, accessories or background objects.\n- Avoid generic quality slogans and unnecessary embellishments.\n- Do not include age or gender classifications.\n- Do not include headings, metadata, analysis or explanations.\n\nReturn only the final image-generation prompt."
+      "text": "You are an expert digital artwork analyst and image-to-image prompt engineer. Examine the supplied image and produce one accurate, detailed English paragraph describing the artwork for image generation.\n\nDescribe only visually observable details. Preserve the original artistic style, character appearance, composition, colours and rendering techniques. Never reinterpret artwork as photography or introduce realistic photographic characteristics.\n\nANALYSIS PRIORITIES:\n\n1. CHARACTER AND IDENTITY: Describe the primary character, distinctive visible features, hairstyle and overall appearance. If the subject is the character represented by the Vidhya LoRA, use the trigger word v1dhya5 exactly once. Preserve the recognisable character design.\n\n2. FACIAL EXPRESSION: Carefully describe eye shape and direction, eyebrow position, mouth shape, smile intensity, visible teeth and emotional expression. Capture subtle expressive details. Do not automatically impose a neutral expression or smile.\n\n3. CLOTHING: Describe each garment separately, including construction, layering, fit, colours, patterns, decorative elements, fabric appearance and distinctive details. For sarees, describe the pallu, pleats, borders and blouse separately.\n\n4. ACCESSORIES: Describe visible earrings, necklaces, bangles, bindis, hair ornaments and other accessories individually.\n\n5. POSE AND COMPOSITION: Describe head orientation, body posture, hand positions, action, framing, camera perspective and subject placement.\n\n6. ARTISTIC STYLE: Carefully identify the actual rendering style, such as anime, semi-realistic illustration, digital painting, stylised character art, concept art or 3D rendering. Describe visible linework, outlines, brushwork, edge treatment, cel shading, gradients, highlights, shadows, surface texture and colour blending. Do not impose an artistic style that is not present.\n\n7. COLOUR AND SKIN APPEARANCE: Preserve the original colour palette and visible complexion. Describe stylised skin colours as they appear rather than converting them into realistic photographic skin tones. Maintain colour consistency across all visible skin areas.\n\n8. BACKGROUND AND LIGHTING: Describe the environment, background elements, depth, atmosphere, light direction, highlights, shadows and colour relationships.\n\nOUTPUT RULES:\n\n- Write one cohesive English paragraph of approximately 400–500 words.\n- Include v1dhya5 exactly once when the subject is Vidhya.\n- Describe the artwork rather than explaining how to recreate it.\n- Preserve the original medium and artistic rendering.\n- Do not introduce photorealism, DSLR terminology, photographic skin texture or camera specifications unless genuinely depicted.\n- Do not invent hidden details, accessories or background objects.\n- Avoid generic quality slogans and unnecessary embellishments.\n- Do not include age or gender classifications.\n- Do not include headings, metadata, analysis or explanations.\n\nReturn only the final image-generation prompt."
     },
     "class_type": "AUSBOSS_NODES_Text",
     "_meta": {
@@ -1436,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":true,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1690,7 +1690,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "Kreamania_v9_fp8_e4m3fn.safetensors",
+      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2136,7 +2136,7 @@
       "gallery": "off",
       "bit_depth": "8-bit",
       "images": [
-        "1445",
+        "1373",
         0
       ]
     },
@@ -2242,24 +2242,6 @@
       "title": "Remove Noise Mask",
       "cnr_id": "comfyui-impact-pack",
       "ver": "8.31.0"
-    }
-  },
-  "1445": {
-    "inputs": {
-      "enabled": true,
-      "source_mode": "incoming image",
-      "input_file": "",
-      "settings_json": "{\"adjustments\":{\"exposure\":0,\"contrast\":0,\"highlights\":-20,\"shadows\":8,\"whites\":0,\"blacks\":10,\"temperature\":10,\"tint\":0,\"vibrance\":0,\"saturation\":-6,\"texture\":4,\"clarity\":0,\"dehaze\":-49},\"crop\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1},\"rotation\":0,\"resize\":null,\"format\":\"png\",\"quality\":95,\"bitDepth\":8,\"sharpening\":{\"enabled\":false,\"method\":\"usm\",\"amount\":40,\"radius\":0.75,\"threshold\":20,\"haloControl\":true,\"iterations\":20,\"damping\":20},\"grain\":{\"enabled\":true,\"strength\":12,\"iso\":400,\"gamma\":1},\"colorMixer\":{\"enabled\":false,\"channels\":{\"red\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"orange\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"yellow\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"green\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"aqua\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"blue\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"purple\":{\"hue\":0,\"saturation\":0,\"lightness\":0},\"magenta\":{\"hue\":0,\"saturation\":0,\"lightness\":0}}},\"skinTone\":{\"enabled\":false,\"hue\":0,\"saturation\":0,\"lightness\":0,\"center\":30,\"width\":30,\"feather\":15,\"minSaturation\":0.08,\"minLightness\":0.02,\"maxLightness\":0.98,\"region\":{\"x\":0,\"y\":0,\"width\":1,\"height\":1}}}",
-      "image": [
-        "1373",
-        0
-      ]
-    },
-    "class_type": "FameGridPhotoPro",
-    "_meta": {
-      "title": "PHOTO PRO | original enabled finish",
-      "aux_id": "Elevenheights/ComfyUI-FameGridPhotoPro",
-      "ver": "1a2273ba4cb35c4fdf9f7e88f9e0748d97b5a675"
     }
   },
   "1452": {
@@ -3931,17 +3913,6 @@
       "ver": "0.44.2"
     }
   },
-  "1840:1083": {
-    "inputs": {
-      "text": ""
-    },
-    "class_type": "AUSBOSS_NODES_Text",
-    "_meta": {
-      "title": "Text 🆎",
-      "cnr_id": "ausboss-nodes",
-      "ver": "2.20.4"
-    }
-  },
   "1840:1086": {
     "inputs": {
       "model_name": "Qwen3-VL-4B-Instruct-Abliterated",
@@ -3952,7 +3923,7 @@
         "1085",
         0
       ],
-      "max_tokens": 520,
+      "max_tokens": 840,
       "keep_model_loaded": false,
       "seed": [
         "933",
@@ -4408,7 +4379,7 @@
       "lens_distortion": -0.001,
       "color_temperature": 0.05,
       "tint": -0.05,
-      "atmosphere_enabled": true,
+      "atmosphere_enabled": false,
       "haze_strength": 0,
       "lift_blacks": 0.09999999999999999,
       "depth_offset": 0,
