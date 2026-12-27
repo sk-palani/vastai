@@ -296,6 +296,12 @@ LORA_MODELS=(
 
   # MOSS_age_slider.safetensors
   "https://civitai.com/api/download/models/3472395?fileId=3376897&token=${CIVITAI_TOKEN}"
+  # breast_size_slider-moss-v1.safetensors
+  "https://civitai.com/api/download/models/3422994?fileId=3317346&token=${CIVITAI_TOKEN}"
+
+  "https://civitai.com/api/download/models/3478360?fileId=3384132&token=${CIVITAI_TOKEN}"
+  # moss_base_expression_concept_v1.safetensors
+  "https://civitai.com/api/download/models/3522986?fileId=3441807&token=${CIVITAI_TOKEN}"
 
   "https://civitai.com/api/download/models/3433342?fileId=3329740&token=${CIVITAI_TOKEN}"
 
