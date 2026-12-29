@@ -1436,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea-000035.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":false,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5, Detailed Emotions and Expressions\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1690,7 +1690,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+      "unet_name": "Kreamania_v9_fp8_e4m3fn.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1707,11 +1707,11 @@
         "933",
         0
       ],
-      "steps": 12,
+      "steps": 13,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "simple",
-      "start_at_step": 8,
+      "scheduler": "sgm_uniform",
+      "start_at_step": 9,
       "end_at_step": 999,
       "return_with_leftover_noise": "enable",
       "model": [
@@ -3121,7 +3121,7 @@
         "933",
         0
       ],
-      "steps": 12,
+      "steps": 32,
       "cfg": 1,
       "sampler_name": "dpmpp_2m_sde",
       "scheduler": "sgm_uniform",
@@ -3155,7 +3155,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#2990ff"
+      "color": "#af2c2c"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
