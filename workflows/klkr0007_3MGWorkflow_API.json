@@ -1436,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":0.6,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2jmq537\",\"name\":\"krea/vidhyas_krea_v3-000051.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":0.6,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2jmq537\",\"name\":\"krea/vidhyas_krea_v3-000051.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"ultra_real_krea2_v3.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1711,6 +1711,7 @@
         0
       ],
       "vlm_reference": true,
+      "reference_size": "small",
       "clip": [
         "1250",
         1
@@ -1789,6 +1790,7 @@
       "threshold": 0.7,
       "fill_holes": true,
       "free_vram": false,
+      "zoom_in": false,
       "image": [
         "1245",
         0
@@ -3079,7 +3081,7 @@
   },
   "1839": {
     "inputs": {
-      "color": "#3d93a9"
+      "color": "#8da6c4"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
@@ -3596,7 +3598,10 @@
         0
       ],
       "cfg": 1,
-      "seed": -1,
+      "seed": [
+        "933",
+        0
+      ],
       "sampler_mode": "standard",
       "bongmath": true,
       "model": [
