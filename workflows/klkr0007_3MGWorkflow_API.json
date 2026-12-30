@@ -814,7 +814,7 @@
       "temporal_size": 4096,
       "temporal_overlap": 64,
       "samples": [
-        "1288",
+        "2088",
         0
       ],
       "vae": [
@@ -1436,7 +1436,7 @@
   },
   "1250": {
     "inputs": {
-      "loras": "[{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":1,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"\"},{\"id\":\"rmwod2jmq537\",\"name\":\"vidhyas_lora_v2_krea.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5, Detailed Emotions and Expressions\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":true,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
+      "loras": "[{\"id\":\"rmwog0t924808\",\"name\":\"krea2_turbo_lora_rank_64_bf16.safetensors\",\"strength\":0.6,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"\"},{\"id\":\"rmwod2jmq537\",\"name\":\"krea/vidhyas_krea_v3-000051.safetensors\",\"strength\":1,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"v1dhya5\"},{\"id\":\"rmwod2p0n539\",\"name\":\"inline-skin-lora-krea-2-raw.safetensors\",\"strength\":0.4,\"strength_clip\":0,\"enabled\":true,\"triggers\":\"inline-skin-lora, detailed skin texture\"},{\"id\":\"rmwofu7bu4285\",\"name\":\"Emotions V1.safetensors\",\"strength\":0.8,\"strength_clip\":1,\"enabled\":false,\"triggers\":\"Detailed Emotions and Expressions\"},{\"id\":\"rmws6m23s4287\",\"name\":\"ThighsKrea2-M5-b14-21-x10.safetensors\",\"strength\":2,\"strength_clip\":0.4,\"enabled\":false,\"triggers\":\"\"}]",
       "trigger_separator": ", ",
       "on_missing": "error",
       "model": [
@@ -1690,7 +1690,7 @@
   },
   "1284": {
     "inputs": {
-      "unet_name": "Kreamania_v9_fp8_e4m3fn.safetensors",
+      "unet_name": "krea2_raw_fp8_scaled.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1698,44 +1698,6 @@
       "title": "Load Diffusion Model",
       "cnr_id": "comfy-core",
       "ver": "0.3.26"
-    }
-  },
-  "1288": {
-    "inputs": {
-      "add_noise": "disable",
-      "noise_seed": [
-        "933",
-        0
-      ],
-      "steps": 13,
-      "cfg": 1,
-      "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "sgm_uniform",
-      "start_at_step": 9,
-      "end_at_step": 999,
-      "return_with_leftover_noise": "enable",
-      "model": [
-        "1250",
-        0
-      ],
-      "positive": [
-        "2078",
-        0
-      ],
-      "negative": [
-        "2079",
-        0
-      ],
-      "latent_image": [
-        "1838",
-        0
-      ]
-    },
-    "class_type": "KSamplerAdvanced",
-    "_meta": {
-      "title": "krea_KSampler (Advanced)",
-      "cnr_id": "comfy-core",
-      "ver": "0.27.0"
     }
   },
   "1289": {
@@ -2197,7 +2159,7 @@
       "contrast": 1,
       "saturation": 0,
       "image": [
-        "1200:1178",
+        "1198",
         0
       ]
     },
@@ -2219,7 +2181,7 @@
         0
       ],
       "on_true": [
-        "1200:1178",
+        "1198",
         0
       ]
     },
@@ -2233,7 +2195,7 @@
   "1444": {
     "inputs": {
       "samples": [
-        "1838",
+        "2087",
         0
       ]
     },
@@ -3115,47 +3077,9 @@
       "ver": "2.29.0"
     }
   },
-  "1838": {
-    "inputs": {
-      "seed": [
-        "933",
-        0
-      ],
-      "steps": 32,
-      "cfg": 1,
-      "sampler_name": "dpmpp_2m_sde",
-      "scheduler": "sgm_uniform",
-      "denoise": [
-        "1150",
-        0
-      ],
-      "model": [
-        "1250",
-        0
-      ],
-      "positive": [
-        "1289",
-        0
-      ],
-      "negative": [
-        "1289",
-        1
-      ],
-      "latent_image": [
-        "1123",
-        0
-      ]
-    },
-    "class_type": "KSampler",
-    "_meta": {
-      "title": "krea_KSampler",
-      "cnr_id": "comfy-core",
-      "ver": "0.25.0"
-    }
-  },
   "1839": {
     "inputs": {
-      "color": "#af2c2c"
+      "color": "#3d93a9"
     },
     "class_type": "ColorToRGBInt",
     "_meta": {
@@ -3644,39 +3568,6 @@
       "ver": "0.49.3"
     }
   },
-  "2078": {
-    "inputs": {
-      "text": [
-        "2054",
-        0
-      ],
-      "clip": [
-        "1250",
-        1
-      ]
-    },
-    "class_type": "CLIPTextEncode",
-    "_meta": {
-      "title": "krea_CLIP Text Encode (Positive Prompt)",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
-    }
-  },
-  "2079": {
-    "inputs": {
-      "text": "",
-      "clip": [
-        "1250",
-        1
-      ]
-    },
-    "class_type": "CLIPTextEncode",
-    "_meta": {
-      "title": "krea_CLIP Text Encode ( Negative Prompt)",
-      "cnr_id": "comfy-core",
-      "ver": "0.9.1"
-    }
-  },
   "2085": {
     "inputs": {
       "string": [
@@ -3691,6 +3582,84 @@
       "title": "Replace Text",
       "cnr_id": "comfy-core",
       "ver": "0.44.2"
+    }
+  },
+  "2087": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "linear/heun_3s",
+      "scheduler": "ddim_uniform",
+      "steps": 6,
+      "steps_to_run": -1,
+      "denoise": [
+        "1150",
+        0
+      ],
+      "cfg": 1,
+      "seed": -1,
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "model": [
+        "1250",
+        0
+      ],
+      "positive": [
+        "1289",
+        0
+      ],
+      "negative": [
+        "1289",
+        1
+      ],
+      "latent_image": [
+        "1123",
+        0
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "krea_ClownsharKSampler",
+      "cnr_id": "RES4LYF",
+      "ver": "cb2c312d979b3ab4aaca97a3b70f892f4be554f4"
+    }
+  },
+  "2088": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "multistep/deis_2m",
+      "scheduler": "beta",
+      "steps": 7,
+      "steps_to_run": -1,
+      "denoise": 0.5,
+      "cfg": 1,
+      "seed": [
+        "933",
+        0
+      ],
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "model": [
+        "1250",
+        0
+      ],
+      "positive": [
+        "1289",
+        0
+      ],
+      "negative": [
+        "1289",
+        1
+      ],
+      "latent_image": [
+        "2087",
+        0
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "krea_ClownsharKSampler",
+      "cnr_id": "RES4LYF",
+      "ver": "cb2c312d979b3ab4aaca97a3b70f892f4be554f4"
     }
   },
   "1842:1068": {
@@ -4364,97 +4333,6 @@
       "output": "depth",
       "moge_geometry": [
         "1049:913",
-        0
-      ]
-    },
-    "class_type": "MoGeRender",
-    "_meta": {
-      "title": "Render MoGe Geometry",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
-  "1200:1178": {
-    "inputs": {
-      "lens_distortion": -0.001,
-      "color_temperature": 0.05,
-      "tint": -0.05,
-      "atmosphere_enabled": false,
-      "haze_strength": 0,
-      "lift_blacks": 0.09999999999999999,
-      "depth_offset": 0,
-      "f_stop": "Manual",
-      "dof_intensity": 0,
-      "dof_auto_focus": false,
-      "dof_sharpness_radius": 0,
-      "dof_focus_point": 0,
-      "light_wrap_strength": 0.25,
-      "promist_strength": 0.01,
-      "halation_strength": 0.1,
-      "chromatic_aberration": 0.003,
-      "vignette_intensity": 0.21000000000000008,
-      "grain_power": 0.021000000000000005,
-      "monochrome_grain": true,
-      "highlight_rolloff": 0.05,
-      "image": [
-        "1198",
-        0
-      ],
-      "depth_map": [
-        "1200:1180",
-        0
-      ]
-    },
-    "class_type": "OpticalRealism",
-    "_meta": {
-      "title": "Optical Realism & Physics",
-      "aux_id": "skatardude10/ComfyUI-Optical-Realism",
-      "ver": "8d6c1e0ab1f45851c9d7bd850f7c9023238e338d"
-    }
-  },
-  "1200:1179": {
-    "inputs": {
-      "resolution_level": 9,
-      "fov_x_degrees": 0,
-      "batch_size": 4,
-      "force_projection": true,
-      "apply_mask": true,
-      "refine_steps": 3,
-      "moge_model": [
-        "973",
-        0
-      ],
-      "image": [
-        "1198",
-        0
-      ]
-    },
-    "class_type": "MoGeInference",
-    "_meta": {
-      "title": "Klein_Run MoGe Inference",
-      "cnr_id": "comfy-core",
-      "ver": "0.44.2"
-    }
-  },
-  "1200:1180": {
-    "inputs": {
-      "image": [
-        "1200:1181",
-        0
-      ]
-    },
-    "class_type": "ImageInvert",
-    "_meta": {
-      "title": "Invert Image Colors",
-      "cnr_id": "comfy-core",
-      "ver": "0.19.5"
-    }
-  },
-  "1200:1181": {
-    "inputs": {
-      "output": "depth",
-      "moge_geometry": [
-        "1200:1179",
         0
       ]
     },
